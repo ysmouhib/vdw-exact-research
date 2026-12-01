@@ -1,5 +1,10 @@
 # Van der Waerden Bounds, Exact UNSAT Research & Lean 4 Formal Proofs
 
+[![CI](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml/badge.svg)](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml)
+[![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
+[![Certificates](https://img.shields.io/badge/certificates-40%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **40 SHA-256-indexed avoidance certificates**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formal kernel proofs**.
 
 ## Documents & Formal Proofs
@@ -66,3 +71,9 @@ python src/rado_and_cyclic_frontiers.py
 | $G_3(\{0,1,7\}), G_3(\{0,2,7\}), G_4(\{0,1,3\})$ | $\ge 87, 87, 94$ | **$\ge 97, \ge 101, \ge 97$** | `G3_017_gt_96`, `G3_027_gt_100`, `G4_013_gt_96` |
 | $R_3(z+6x=7y), R_3(z+7x=8y), R_3(z+8x=9y)$ | — | **Exact `69`**, **$\ge 97$**, **$\ge 90$** | 4-solver UNSAT (`R3 k=6, N=69`), `R3_k6_gt_68`, `R3_k7_gt_96`, `R3_k8_gt_89` |
 | $G_3(\{0,2,5\}) = 77$ UNSAT speed | `320.9s` / `389.6s` | **`25.396s`** (`C2`, `glucose42`) | [`results/ablation_benchmark.json`](results/ablation_benchmark.json) |
+
+---
+
+## Citation & License
+
+Released under the [MIT License](LICENSE). Machine-readable citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).

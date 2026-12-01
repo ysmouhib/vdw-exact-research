@@ -37,8 +37,21 @@ def check_3ap_free(N: int, subset: Iterable[int]) -> list[int]:
 def has_3ap_free_of_size(N: int, k: int, allowed: list[int] | None = None) -> list[int] | None:
     lits = [x + 1 for x in (range(N) if allowed is None else allowed)]
     cnf = CardEnc.atleast(lits=lits, bound=k, encoding=EncType.totalizer)
+    top = cnf.nv
+    clauses = list(cnf.clauses)
+    if allowed is None and k >= 2:
+        # Reflection x -> (N - 1 - x) preserves 3-APs and maps {0..N-1} onto itself;
+        # every size-k subset has >= ceil(k/2) elements in either {0..ceil(N/2)-1}
+        # or its reflection, so WLOG at least (k+1)//2 elements lie in {0..(N+1)//2 - 1}.
+        sym = CardEnc.atleast(
+            lits=[x + 1 for x in range((N + 1) // 2)],
+            bound=(k + 1) // 2,
+            top_id=top,
+            encoding=EncType.totalizer,
+        )
+        clauses.extend(sym.clauses)
     allowed_set = set(range(N) if allowed is None else allowed)
-    with Cadical195(bootstrap_with=cnf.clauses) as s:
+    with Cadical195(bootstrap_with=clauses) as s:
         if allowed is not None:
             for x in range(N):
                 if x not in allowed_set:

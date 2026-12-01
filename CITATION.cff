@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "vdw-exact-research: Van der Waerden Bounds, Exact UNSAT Research, and Lean 4 Formal Proofs"
+message: "If you use the certificates, SAT/UNSAT witnesses, or Lean 4 formal proofs from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/vdw-exact-research"
+version: "1.0.1"
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - van der Waerden numbers
+  - Rado numbers
+  - Gallai homothety
+  - off-diagonal Ramsey theory
+  - SAT solving
+  - Lean 4
+  - formal verification
+abstract: >-
+  Reproducible SAT/UNSAT verification engines, 40 SHA-256-indexed avoidance certificates,
+  exact off-diagonal van der Waerden numbers w(22..31; 2^(r-2), 3, 3) = 54..70,
+  universal infinite 2-color Rado closed-form theorems, restricted-gap ceilings, and
+  zero-sorry Lean 4.35.0 formalizations (VdwCerts and UpperBoundsFormal).

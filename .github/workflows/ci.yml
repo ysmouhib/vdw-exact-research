@@ -1,0 +1,101 @@
+name: Lean 4 & Certificate Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene-and-stdlib-verify:
+    name: Stage 1 - Hygiene, Lean Lint & Stdlib Certificate Verifier
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan for personal paths & Lean cheat tokens
+        run: |
+          python - << 'EOF'
+          import ast, pathlib, re
+
+          root = pathlib.Path(".")
+          leak_pat = re.compile("[A-Za-z]:" + r"[\\/]Users[\\/][A-Za-z0-9._-]+|/" + "(?:Users|home)/[A-Za-z0-9._-]+/|" + "file:" + "///")
+          for p in root.rglob("*"):
+              if not p.is_file() or ".git" in p.parts:
+                  continue
+              if p.suffix in {".py", ".md", ".lean", ".toml", ".cff", ".json", ".yml", ".yaml", ".txt"}:
+                  txt = p.read_text(encoding="utf-8", errors="replace")
+                  assert not leak_pat.search(txt), f"Personal path leak in {p}"
+
+          def strip_lean_comments(s: str) -> str:
+              out, i, n, depth = [], 0, len(s), 0
+              while i < n:
+                  if depth == 0 and s[i:i+2] == "--":
+                      while i < n and s[i] != "\n":
+                          i += 1
+                  elif s[i:i+2] == "/-":
+                      depth += 1
+                      i += 2
+                  elif depth > 0 and s[i:i+2] == "-/":
+                      depth -= 1
+                      i += 2
+                  elif depth == 0:
+                      out.append(s[i])
+                      i += 1
+                  else:
+                      i += 1
+              return "".join(out)
+
+          strict_bad = ("sorry", "admit", "@[extern]", "@[csimp]", "unsafe", "axiom")
+          pure_kernel_files = [
+              pathlib.Path("lean/VdwCerts/Basic.lean"),
+              pathlib.Path("offdiag_w29_w31/UpperBoundsFormal.lean"),
+          ]
+          all_lean = list((root / "lean").rglob("*.lean")) + [pathlib.Path("offdiag_w29_w31/UpperBoundsFormal.lean")]
+          for p in sorted(all_lean):
+              clean = strip_lean_comments(p.read_text(encoding="utf-8"))
+              bad = strict_bad + (("native_decide",) if p in pure_kernel_files else ())
+              for tok in bad:
+                  pat = r"\b" + re.escape(tok) + r"\b" if tok[0].isalpha() else re.escape(tok)
+                  assert not re.search(pat, clean), f"Forbidden token {tok!r} in {p}"
+
+          tree = ast.parse(pathlib.Path("verify_all.py").read_text(encoding="utf-8"))
+          allowed = {"__future__", "hashlib", "json", "pathlib", "sys", "time"}
+          for node in ast.walk(tree):
+              if isinstance(node, ast.Import):
+                  for alias in node.names:
+                      assert alias.name.split(".")[0] in allowed, f"Forbidden import {alias.name}"
+              elif isinstance(node, ast.ImportFrom):
+                  assert node.module and node.module.split(".")[0] in allowed, f"Forbidden import {node.module}"
+          print("Hygiene, Lean token lint, and stdlib AST checks passed.")
+          EOF
+      - name: Run pure-stdlib 40-certificate verifier
+        run: python verify_all.py
+
+  lean-and-sat-verify:
+    name: Stage 2 - Lean 4.35.0 Build & SAT w(29..31) Audit
+    runs-on: ubuntu-latest
+    needs: hygiene-and-stdlib-verify
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python SAT dependencies
+        run: python -m pip install --upgrade pip && pip install python-sat
+      - name: Install elan (Lean 4.35.0)
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build Lean 4 VdwCerts & UpperBoundsFormal
+        run: |
+          cd lean && lake build VdwCerts && cd ..
+          lean offdiag_w29_w31/UpperBoundsFormal.lean
+      - name: Run SAT verifier for w(29..31)
+        run: python offdiag_w29_w31/verify_cert01_w29_w31.py

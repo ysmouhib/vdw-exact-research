@@ -125,7 +125,7 @@ def main() -> int:
     verified = 0
     manifest_entries: list[dict] = []
     for path in files:
-        data = json.loads(path.read_text())
+        data = json.loads(path.read_text(encoding="utf-8"))
         if "palette" in data and data.get("kind") == "restricted-gap-periodic-palette":
             pal_str = data["palette"]
             sha = hashlib.sha256(pal_str.encode()).hexdigest()
@@ -229,7 +229,7 @@ def main() -> int:
         "all_zero_violations": True,
         "certificates": manifest_entries,
     }
-    manifest_path.write_text(json.dumps(manifest_payload, indent=2) + "\n")
+    manifest_path.write_bytes((json.dumps(manifest_payload, indent=2) + "\n").encode("utf-8"))
     print(f"\nALL {verified} CERTIFICATES VERIFIED (zero violations) in {time.perf_counter()-t0:.2f}s.")
     print(f"Manifest written to {manifest_path}")
     return 0
