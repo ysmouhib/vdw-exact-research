@@ -1,0 +1,60 @@
+{
+  "kappa_sum_3_4": {
+    "kind": "restricted-gap-periodic-palette",
+    "t": 3,
+    "r": 4,
+    "K": 36,
+    "period": 37,
+    "prime": 37,
+    "primitive_root": 2,
+    "palette": "0012233030020311031312331202212110032",
+    "sha256_palette": "d4c865724513c943af2b4ae47dca6ab96ea080c0e864523002de1da99fa117a0",
+    "pairs_checked": 1332,
+    "bad_gap_le_36": 0,
+    "upper_bound_W43": 76,
+    "forcing_K37_N76_quick": {
+      "status": "UNKNOWN",
+      "solver": "cadical195",
+      "time": 5.0
+    }
+  },
+  "kappa_sum_4_3": {
+    "kind": "restricted-gap-periodic-palette",
+    "t": 4,
+    "r": 3,
+    "K": 96,
+    "period": 97,
+    "prime": 97,
+    "primitive_root": 5,
+    "z0": 0,
+    "palette": "0011212102220122120002021220010120021112110110002200011011211120021010022120200021221022201212110",
+    "sha256_palette": "724e32067b6842824ee90ff7769511508b5849a0f5fb1a9a7db135f261ad7ac5",
+    "pairs_checked": 9312,
+    "bad_gap_le_96": 0,
+    "upper_bound_W34": 293
+  },
+  "kappa_sum_5_2": {
+    "kind": "restricted-gap-periodic-palette",
+    "t": 5,
+    "r": 2,
+    "K": 43,
+    "period": 44,
+    "palette": "01111011110111100010111000010000100001110100",
+    "sha256_palette": "579edabc81fa2042e63a1ae295d6b0172ab39508ea79260d71d0b6d5c843aba0",
+    "bad_5ap_gap_le_K": 0,
+    "upper_bound_W25": 178,
+    "time": 0.152
+  },
+  "kappa_sum_6_2": {
+    "kind": "restricted-gap-periodic-palette",
+    "t": 6,
+    "r": 2,
+    "K": 225,
+    "period": 226,
+    "palette": "0000110001000010111110110000101000011011111010000100011000001001000101110001011010110011001010010111000101110110111110011101111010000010011110101111001000001011110111001111101101110100011101001010011001101011010001110100010010",
+    "sha256_palette": "bf8b3d5ff8ae7418334c9750103ba471c0b321e5e9fa4a217a1a8dcf8e1be378",
+    "bad_6ap_gap_le_K": 0,
+    "upper_bound_W26": 1132,
+    "time": 2.229
+  }
+}

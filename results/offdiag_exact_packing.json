@@ -1,0 +1,341 @@
+{
+  "campaign_1a": {
+    "rk_values": {
+      "52": 17,
+      "53": 17,
+      "54": 18,
+      "55": 18,
+      "56": 18,
+      "57": 18,
+      "58": 19,
+      "59": 19,
+      "60": 19,
+      "61": 19,
+      "62": 19,
+      "63": 20
+    },
+    "thresholds": {
+      "t19_N52_calib": {
+        "status": "UNSAT",
+        "method": "complete_set_packing_dual",
+        "rk": 17,
+        "target_cov": 33,
+        "pairs": [
+          {
+            "m0": 17,
+            "c0": 50,
+            "dual0": true,
+            "m1_min": 16,
+            "mode": "dual_solver_residual_unsat"
+          }
+        ],
+        "time": 8.836
+      },
+      "t20": {
+        "sat_max_N": 53,
+        "steps": {
+          "53": {
+            "status": "SAT",
+            "solver": "cadical195",
+            "time": 3.16,
+            "sha256": "5aaf268d0b54230a326e11b6fdbad0d798406cf34c7324dd7b919a568bda8553"
+          },
+          "54": {
+            "status": "UNSAT",
+            "method": "complete_set_packing_dual",
+            "rk": 18,
+            "target_cov": 34,
+            "pairs": [
+              {
+                "m0": 18,
+                "c0": 2,
+                "dual0": true,
+                "m1_min": 16,
+                "mode": "dual_solver_residual_unsat"
+              },
+              {
+                "m0": 17,
+                "c0": 564,
+                "dual0": true,
+                "m1_min": 17,
+                "c1": 564,
+                "dual1": true,
+                "mode": "all_pairs_disjoint"
+              }
+            ],
+            "time": 21.981
+          }
+        },
+        "exact_w": 54
+      },
+      "t21": {
+        "sat_max_N": 56,
+        "steps": {
+          "54": {
+            "status": "SAT",
+            "solver": "gluecard4",
+            "time": 2.346,
+            "sha256": "d10aaac633873ad2b8a2d62f0aa8b1e1c87f75b54f5ddad5e33d7a55d214f6d8"
+          },
+          "55": {
+            "status": "SAT",
+            "solver": "mergesat3",
+            "time": 2.377,
+            "sha256": "53e1582c7353a76461866ca15ac4b121c8b0d37fb6951f9829d9ee257febe1a6"
+          },
+          "56": {
+            "status": "SAT",
+            "solver": "cadical195",
+            "time": 3.059,
+            "sha256": "4fb2be3e66c5421fc46d825e1f1dd60fe37bcdb5b4ab1d15ea237dc7c7bd5e67"
+          },
+          "57": {
+            "status": "UNSAT",
+            "method": "complete_set_packing_dual",
+            "rk": 18,
+            "target_cov": 36,
+            "pairs": [
+              {
+                "m0": 18,
+                "c0": 56,
+                "dual0": true,
+                "m1_min": 18,
+                "c1": 56,
+                "dual1": true,
+                "mode": "all_pairs_disjoint"
+              }
+            ],
+            "time": 20.979
+          }
+        },
+        "exact_w": 57
+      },
+      "t22": {
+        "sat_max_N": 57,
+        "steps": {
+          "57": {
+            "status": "SAT",
+            "solver": "glucose42",
+            "time": 2.408,
+            "sha256": "cef70583fa8eb9994b33dc631df51b8d606b6434d788b5ad897000f8feffc133"
+          },
+          "58": {
+            "status": "UNSAT",
+            "method": "complete_set_packing_dual",
+            "rk": 19,
+            "target_cov": 36,
+            "pairs": [
+              {
+                "m0": 19,
+                "c0": 2,
+                "dual0": true,
+                "m1_min": 17,
+                "mode": "dual_solver_residual_unsat"
+              },
+              {
+                "m0": 18,
+                "c0": 187,
+                "dual0": true,
+                "m1_min": 18,
+                "c1": 187,
+                "dual1": true,
+                "mode": "all_pairs_disjoint"
+              }
+            ],
+            "time": 39.264
+          }
+        },
+        "exact_w": 58
+      },
+      "t23": {
+        "sat_max_N": 58,
+        "steps": {
+          "58": {
+            "status": "SAT",
+            "solver": "cadical195",
+            "time": 2.423,
+            "sha256": "ddecb880d2205456ce024bc3dc0e5be28a859b03d766108f2d732bf273362df7"
+          },
+          "59": {
+            "status": "UNSAT",
+            "method": "complete_set_packing_dual",
+            "rk": 19,
+            "target_cov": 36,
+            "pairs": [
+              {
+                "m0": 19,
+                "c0": 4,
+                "dual0": true,
+                "m1_min": 17,
+                "mode": "dual_solver_residual_unsat"
+              },
+              {
+                "m0": 18,
+                "c0": 500,
+                "dual0": true,
+                "m1_min": 18,
+                "c1": 500,
+                "dual1": true,
+                "mode": "all_pairs_disjoint"
+              }
+            ],
+            "time": 79.14
+          }
+        },
+        "exact_w": 59
+      },
+      "t24": {
+        "sat_max_N": 61,
+        "steps": {
+          "59": {
+            "status": "SAT",
+            "solver": "cadical195",
+            "time": 2.488,
+            "sha256": "8da73e38fb268c7f8b4e4f4606cc97f955c7665787a5f08ccbbe57b25b20dea8"
+          },
+          "60": {
+            "status": "SAT",
+            "solver": "gluecard4",
+            "time": 21.791,
+            "sha256": "8b97f06de803388aa519a6551f49493889901186d1a29194c4c617b6045839f4"
+          },
+          "61": {
+            "status": "SAT",
+            "solver": "cadical195",
+            "time": 2.708,
+            "sha256": "781cbfb69609dc8fd10cb4a3140f45e280662336811f61f21ea34a1b58906715"
+          },
+          "62": {
+            "status": "UNSAT",
+            "method": "complete_set_packing_dual",
+            "rk": 19,
+            "target_cov": 38,
+            "pairs": [
+              {
+                "m0": 19,
+                "c0": 48,
+                "dual0": true,
+                "m1_min": 19,
+                "c1": 48,
+                "dual1": true,
+                "mode": "all_pairs_disjoint"
+              }
+            ],
+            "time": 73.473
+          }
+        },
+        "exact_w": 62
+      },
+      "t25": {
+        "sat_max_N": 62,
+        "steps": {
+          "62": {
+            "status": "SAT",
+            "solver": "cadical153",
+            "time": 11.93,
+            "sha256": "9db18a216a796261a384741056ff9add2eb0595fe0bc51dced8ea8e0c3283e64"
+          },
+          "63": {
+            "status": "UNKNOWN",
+            "reason": "incomplete enum for size 19 (46 sets)",
+            "pairs_checked": [
+              {
+                "m0": 20,
+                "c0": 2,
+                "dual0": true,
+                "m1_min": 18,
+                "mode": "dual_solver_residual_unsat"
+              }
+            ],
+            "time": 40.654
+          }
+        }
+      }
+    }
+  },
+  "campaign_1b": {
+    "calib_t6_N52": {
+      "N51": "SAT",
+      "N51_time": 20.899,
+      "N52": "UNKNOWN",
+      "N52_solver": "none",
+      "N52_time": 45.0
+    },
+    "t7": {
+      "52": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 3.545,
+        "sha256": "189b871abbf4cd8e063722b097ea3cf90db5cc461dc2b693c5d404ada05a8571"
+      },
+      "53": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.36,
+        "sha256": "c54965b1c26f8431c29efd39b23c6246af4fdf467ebb7d45ff6cc8d871caafc9"
+      },
+      "54": {
+        "status": "SAT",
+        "solver": "mergesat3",
+        "time": 5.846,
+        "sha256": "a5a588be787d08b59b6986711ab36cefd72297f39c60e1154ebb5395c558623f"
+      },
+      "55": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 20.403,
+        "sha256": "180547a00d387af66d611ebcad90ded21eb06c7283983dd4140a3792927f749a"
+      },
+      "56": {
+        "status": "UNKNOWN",
+        "time": 45.0
+      }
+    },
+    "t8": {
+      "56": {
+        "status": "SAT",
+        "solver": "cadical153",
+        "time": 3.534,
+        "sha256": "b9e6b1fa7e1cb539e372f1e88a2d0db82d4087eba221e1ab04f84b019dfca8b2"
+      },
+      "57": {
+        "status": "UNKNOWN",
+        "time": 45.0
+      }
+    }
+  },
+  "campaign_1c": {
+    "calib_t6_N67": {
+      "N66": "SAT",
+      "N66_time": 5.445,
+      "N67": "UNKNOWN",
+      "N67_solver": "none",
+      "N67_time": 45.0
+    },
+    "t7": {
+      "67": {
+        "status": "SAT",
+        "solver": "gluecard4",
+        "time": 3.877,
+        "sha256": "e49e920b5e2207d6c86d70859000ddee8568bdf4b95b2e39cde92dfb4c93827b"
+      },
+      "68": {
+        "status": "UNKNOWN",
+        "time": 45.0
+      }
+    },
+    "t8": {
+      "68": {
+        "status": "SAT",
+        "solver": "glucose42",
+        "time": 30.042,
+        "sha256": "d8c12d709e76a11be4f5725e5ad4f9eca7aeeaa9919fdc3c5f6505ce7d922091"
+      },
+      "69": {
+        "status": "UNKNOWN",
+        "time": 45.0
+      }
+    }
+  },
+  "total_time_s": 970.34
+}

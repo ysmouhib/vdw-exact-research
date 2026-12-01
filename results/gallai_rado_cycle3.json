@@ -1,0 +1,647 @@
+{
+  "frontiers": {
+    "G3({0,1,7})": {
+      "max_sat_N": 96,
+      "steps": {
+        "91": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9101)",
+          "sha256": "4dd381a8a800d17e25478039017bcd1f650646ecc98e8e24ead63f5a729597bb"
+        },
+        "92": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9201)",
+          "sha256": "131f2f91c75654eff8ecfe9bffee3031615e7fb3e339b616066f5aee8442dc8f"
+        },
+        "93": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9301)",
+          "sha256": "f9c8de96e4b8ba671cf1e642eed17b4878408f81e83e28032074527237547fc2"
+        },
+        "94": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9401)",
+          "sha256": "207982dca470e59be49d1453b3dd11d44c6de6177ef815b77fb3ca573f526c9f"
+        },
+        "95": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9501)",
+          "sha256": "d51556b636c5f119fb4809ecbffab5ac2ce0efad9dc200cc477b63d2135b9e7f"
+        },
+        "96": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9601)",
+          "sha256": "7818ec17d662c7164e70915f4d0ce21f16ef8726d010f1a4222c0ed2fe89fe5c"
+        },
+        "97": {
+          "status": "UNKNOWN"
+        }
+      }
+    },
+    "G3({0,2,7})": {
+      "max_sat_N": 100,
+      "steps": {
+        "91": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9101)",
+          "sha256": "19c22fbe26ac1a3bdaec655dbba14ba171431190ee680760b9d65b5a0247bd21"
+        },
+        "92": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9201)",
+          "sha256": "c5bcab81373df7f3a1c133797f893e73a247c44c877d58bc31811d95292a4649"
+        },
+        "93": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9301)",
+          "sha256": "7ca206abade9829a828117fe6d1a6900a5ab8929cdadac375b72eaea267cb904"
+        },
+        "94": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9401)",
+          "sha256": "19418a19dbb88c4d3508d23eddac2528b54251e29d99c5846766984aa030cc8f"
+        },
+        "95": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9501)",
+          "sha256": "fa43bbe30de624547b34847f98411af67f17cf6d54ecccc0d65024a57d7171f6"
+        },
+        "96": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9601)",
+          "sha256": "4d41399d6191cd843e2254af49e40ad078c6a5ea0c7d6d4688ef69b77990f860"
+        },
+        "97": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9701)",
+          "sha256": "a8b82fdb754eebe2eb66d510f259d9186624b14082fee05b546278770230ab4b"
+        },
+        "98": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9801)",
+          "sha256": "add08f85b9fa9192a323b5abb216892460c6a617c53ebdb2f02d1cca9bb1574d"
+        },
+        "99": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9901)",
+          "sha256": "329886a09337b1dffdc86128d72f2473272a13a2d0b63144ebdbbc6f9ab08d6b"
+        },
+        "100": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=10001)",
+          "sha256": "1671086006c8e406c67b86a4e33f4b4b310b99e217bb2934b25b4df4707c9b43"
+        },
+        "101": {
+          "status": "UNKNOWN"
+        }
+      }
+    },
+    "G3({0,1,6})": {
+      "max_sat_N": null,
+      "steps": {
+        "82": {
+          "status": "UNKNOWN"
+        }
+      }
+    },
+    "R4(z+2x=3y)": {
+      "max_sat_N": 58,
+      "steps": {
+        "59": {
+          "status": "UNKNOWN"
+        }
+      }
+    },
+    "G4({0,1,3})": {
+      "max_sat_N": 96,
+      "steps": {
+        "94": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9402)",
+          "sha256": "b32a9cfcf224cd9205de90215600746486326b7baec55629f2ddf2175db0e444"
+        },
+        "95": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9502)",
+          "sha256": "5b7bf6388c6059d759f6015a5680122097c0d356c1f68f980804c153db01fb6e"
+        },
+        "96": {
+          "status": "SAT",
+          "method": "tabu_sls(seed=9602)",
+          "sha256": "a1a61080bb46401f0ead4b1ab7cfeeaee4e7ebd5a2679f78dca21fd071fa2e78"
+        },
+        "97": {
+          "status": "UNKNOWN"
+        }
+      }
+    }
+  },
+  "rado_exact": {
+    "R2_k6": {
+      "name": "R2(z+6x=7y)",
+      "shapes": [
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "steps": {
+        "20": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.854
+        },
+        "21": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.873
+        },
+        "22": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.875
+        },
+        "23": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.756
+        },
+        "24": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.724
+        },
+        "25": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.689
+        },
+        "26": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.67
+        },
+        "27": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.641
+        },
+        "28": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.652
+        },
+        "29": {
+          "status": "UNSAT",
+          "solver": "cadical195",
+          "time": 1.814,
+          "cadical195": "UNSAT",
+          "glucose42": "UNSAT"
+        }
+      },
+      "exact_value": 29,
+      "cert_file": "rado_R2_k6_N28.json",
+      "sha256": "338ef481791780ba52629b8fabd093d8279314d2b592e9e15a41a79537291bc5"
+    },
+    "R2_k7": {
+      "name": "R2(z+7x=8y)",
+      "shapes": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "steps": {
+        "24": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.757
+        },
+        "25": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.682
+        },
+        "26": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.76
+        },
+        "27": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.645
+        },
+        "28": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.626
+        },
+        "29": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.757
+        },
+        "30": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.712
+        },
+        "31": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.647
+        },
+        "32": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.995
+        },
+        "33": {
+          "status": "UNSAT",
+          "solver": "cadical195",
+          "time": 1.691,
+          "cadical195": "UNSAT",
+          "glucose42": "UNSAT"
+        }
+      },
+      "exact_value": 33,
+      "cert_file": "rado_R2_k7_N32.json",
+      "sha256": "1649abf429cba8c050fc27f95da7590d438c6c4e0736c7b60a0a0816edb870fd"
+    },
+    "R2_k8": {
+      "name": "R2(z+8x=9y)",
+      "shapes": [
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          8,
+          9
+        ]
+      ],
+      "steps": {
+        "28": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.793
+        },
+        "29": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.781
+        },
+        "30": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.66
+        },
+        "31": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 2.148
+        },
+        "32": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.716
+        },
+        "33": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.887
+        },
+        "34": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 1.621
+        },
+        "35": {
+          "status": "UNSAT",
+          "solver": "cadical195",
+          "time": 1.659,
+          "cadical195": "UNSAT",
+          "glucose42": "UNSAT"
+        }
+      },
+      "exact_value": 35,
+      "cert_file": "rado_R2_k8_N34.json",
+      "sha256": "0221879ca47e504d440e4dc2d92109f7e9d2e30dc41d0f17f25da06cb80bf5d7"
+    },
+    "R3_k6": {
+      "name": "R3(z+6x=7y)",
+      "shapes": [
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "steps": {
+        "55": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 4.857
+        },
+        "56": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 13.766
+        },
+        "57": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.648
+        },
+        "58": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 9.778
+        },
+        "59": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 12.773
+        },
+        "60": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.6
+        },
+        "61": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 11.17
+        },
+        "62": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 14.806
+        },
+        "63": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 8.006
+        },
+        "64": {
+          "status": "SAT",
+          "solver": "gluecard4",
+          "time": 15.976
+        },
+        "65": {
+          "status": "SAT",
+          "solver": "cadical153",
+          "time": 17.099
+        },
+        "66": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 11.189
+        },
+        "67": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 11.766
+        },
+        "68": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 12.377
+        },
+        "69": {
+          "status": "UNSAT",
+          "solver": "gluecard4",
+          "time": 59.374,
+          "cadical195": "UNKNOWN",
+          "glucose42": "UNKNOWN"
+        }
+      }
+    },
+    "R3_k7": {
+      "name": "R3(z+7x=8y)",
+      "shapes": [
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "steps": {
+        "60": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 3.421
+        },
+        "61": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 3.652
+        },
+        "62": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 3.666
+        },
+        "63": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 11.514
+        },
+        "64": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 8.119
+        },
+        "65": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.443
+        },
+        "66": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.902
+        },
+        "67": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.69
+        },
+        "68": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.669
+        },
+        "69": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.088
+        },
+        "70": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.788
+        },
+        "71": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.672
+        },
+        "72": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.598
+        },
+        "73": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.76
+        },
+        "74": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.649
+        },
+        "75": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 8.165
+        },
+        "76": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.249
+        },
+        "77": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.511
+        },
+        "78": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 5.94
+        },
+        "79": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.73
+        },
+        "80": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 7.159
+        },
+        "81": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 6.237
+        },
+        "82": {
+          "status": "SAT",
+          "solver": "gluecard4",
+          "time": 6.609
+        },
+        "83": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 7.178
+        },
+        "84": {
+          "status": "SAT",
+          "solver": "gluecard4",
+          "time": 7.469
+        },
+        "85": {
+          "status": "SAT",
+          "solver": "gluecard4",
+          "time": 7.362
+        },
+        "86": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 7.357
+        },
+        "87": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 11.294
+        },
+        "88": {
+          "status": "SAT",
+          "solver": "cadical153",
+          "time": 10.715
+        },
+        "89": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 8.305
+        },
+        "90": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 8.436
+        },
+        "91": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 7.908
+        },
+        "92": {
+          "status": "SAT",
+          "solver": "cadical195",
+          "time": 7.713
+        },
+        "93": {
+          "status": "SAT",
+          "solver": "gluecard4",
+          "time": 10.132
+        },
+        "94": {
+          "status": "SAT",
+          "solver": "cadical153",
+          "time": 8.87
+        },
+        "95": {
+          "status": "SAT",
+          "solver": "cadical153",
+          "time": 13.274
+        },
+        "96": {
+          "status": "SAT",
+          "solver": "cadical153",
+          "time": 9.002
+        },
+        "97": {
+          "status": "UNKNOWN",
+          "time": 60.0
+        }
+      }
+    }
+  }
+}

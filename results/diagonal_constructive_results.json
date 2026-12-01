@@ -1,0 +1,31 @@
+{
+  "k4_constructions": {
+    "W(8,4)": {
+      "N": 11867,
+      "sha256": "b8ce8bf1675148dfcb6d15eeabf1a18d87f8384e906c2cfd812627b6f49dfcbc",
+      "file": "W_8_4_N11867.json",
+      "method": "Reverse Xu Z_349 x W(2,4)>34 + boundary SAT + greedy ext"
+    },
+    "W(9,4)": {
+      "N": 29515,
+      "file": "W_9_4_N29515.json",
+      "method": "BCT q=3 over Rabung W(6,4)>9778 + endpoint ext"
+    },
+    "W(10,4)": {
+      "N": 48894,
+      "sha256": "693764c8c2bbb3581d2f21631e392613f1d93ac4712a8b19b495940a800508ad",
+      "file": "W_10_4_N48894.json",
+      "method": "Z_5 fractional hypergraph blow-up (2x cyclic {0,1,2}) over W(6,4)>9778 + ext"
+    },
+    "W(11,4)": {
+      "N": 107562,
+      "sha256": "ab9814d8bf36393e9f27fea1fee5ea0e2c0a312228a307c4a27ca1405d2cf17b",
+      "file": "W_11_4_N107562.json",
+      "method": "Z_11 cyclic-shift blow-up (S=[0, 1, 2, 4, 5, 7]) over W(6,4)>9778 + greedy ext"
+    }
+  },
+  "W_9_3_probe": {
+    "best_N": 0,
+    "status": "no_base"
+  }
+}

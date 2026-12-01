@@ -1,0 +1,11 @@
+{
+  "kind": "restricted-gap-periodic-palette",
+  "t": 3,
+  "r": 3,
+  "K": 11,
+  "period": 12,
+  "palette": "001001122122",
+  "sha256_palette": "9c6a2c0f3501ab9d6c484940ad973c6f68620cf526bdd36c63e8bfd6adb62bff",
+  "bad_3ap_gap_le_11": 0,
+  "exact_forcing_linear_gap12_N": 27
+}

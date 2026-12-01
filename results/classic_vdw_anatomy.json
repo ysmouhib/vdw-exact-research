@@ -1,0 +1,1070 @@
+{
+  "curves": {
+    "(2,3)": [
+      {
+        "N": 1,
+        "canonical_count": 1,
+        "labeled_count": 2,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 2,
+        "canonical_count": 2,
+        "labeled_count": 4,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 3,
+        "canonical_count": 3,
+        "labeled_count": 6,
+        "entropy_per_site": 0.86165,
+        "step_survival_sigma": 0.75,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 4,
+        "canonical_count": 5,
+        "labeled_count": 10,
+        "entropy_per_site": 0.83048,
+        "step_survival_sigma": 0.83333,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 5,
+        "canonical_count": 7,
+        "labeled_count": 14,
+        "entropy_per_site": 0.76147,
+        "step_survival_sigma": 0.7,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 6,
+        "canonical_count": 10,
+        "labeled_count": 20,
+        "entropy_per_site": 0.72032,
+        "step_survival_sigma": 0.71429,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 7,
+        "canonical_count": 8,
+        "labeled_count": 16,
+        "entropy_per_site": 0.57143,
+        "step_survival_sigma": 0.4,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 8,
+        "canonical_count": 3,
+        "labeled_count": 6,
+        "entropy_per_site": 0.32312,
+        "step_survival_sigma": 0.1875,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 9,
+        "canonical_count": 0,
+        "labeled_count": 0,
+        "entropy_per_site": 0.0,
+        "step_survival_sigma": 0.0,
+        "source": "EXACT_DFS"
+      }
+    ],
+    "(3,3)": [
+      {
+        "N": 1,
+        "canonical_count": 1,
+        "labeled_count": 3,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 2,
+        "canonical_count": 2,
+        "labeled_count": 9,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 3,
+        "canonical_count": 4,
+        "labeled_count": 24,
+        "entropy_per_site": 0.96426,
+        "step_survival_sigma": 0.88889,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 4,
+        "canonical_count": 11,
+        "labeled_count": 66,
+        "entropy_per_site": 0.9534,
+        "step_survival_sigma": 0.91667,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 5,
+        "canonical_count": 28,
+        "labeled_count": 168,
+        "entropy_per_site": 0.93281,
+        "step_survival_sigma": 0.84848,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 6,
+        "canonical_count": 71,
+        "labeled_count": 426,
+        "entropy_per_site": 0.9185,
+        "step_survival_sigma": 0.84524,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 7,
+        "canonical_count": 155,
+        "labeled_count": 930,
+        "entropy_per_site": 0.88881,
+        "step_survival_sigma": 0.7277,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 8,
+        "canonical_count": 327,
+        "labeled_count": 1962,
+        "entropy_per_site": 0.86265,
+        "step_survival_sigma": 0.70323,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 9,
+        "canonical_count": 601,
+        "labeled_count": 3606,
+        "entropy_per_site": 0.82835,
+        "step_survival_sigma": 0.61264,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 10,
+        "canonical_count": 1174,
+        "labeled_count": 7044,
+        "entropy_per_site": 0.80647,
+        "step_survival_sigma": 0.65114,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 11,
+        "canonical_count": 1965,
+        "labeled_count": 11790,
+        "entropy_per_site": 0.77577,
+        "step_survival_sigma": 0.55792,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 12,
+        "canonical_count": 3267,
+        "labeled_count": 19602,
+        "entropy_per_site": 0.74969,
+        "step_survival_sigma": 0.5542,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 13,
+        "canonical_count": 4937,
+        "labeled_count": 29622,
+        "entropy_per_site": 0.72093,
+        "step_survival_sigma": 0.50372,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 14,
+        "canonical_count": 7553,
+        "labeled_count": 45318,
+        "entropy_per_site": 0.69708,
+        "step_survival_sigma": 0.50996,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 15,
+        "canonical_count": 9574,
+        "labeled_count": 57444,
+        "entropy_per_site": 0.66499,
+        "step_survival_sigma": 0.42253,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 16,
+        "canonical_count": 12409,
+        "labeled_count": 74454,
+        "entropy_per_site": 0.63819,
+        "step_survival_sigma": 0.43204,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 17,
+        "canonical_count": 14242,
+        "labeled_count": 85452,
+        "entropy_per_site": 0.60802,
+        "step_survival_sigma": 0.38257,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 18,
+        "canonical_count": 15920,
+        "labeled_count": 95520,
+        "entropy_per_site": 0.57988,
+        "step_survival_sigma": 0.37261,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 19,
+        "canonical_count": 14136,
+        "labeled_count": 84816,
+        "entropy_per_site": 0.54366,
+        "step_survival_sigma": 0.29598,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 20,
+        "canonical_count": 11930,
+        "labeled_count": 71580,
+        "entropy_per_site": 0.50876,
+        "step_survival_sigma": 0.28131,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 21,
+        "canonical_count": 8428,
+        "labeled_count": 50568,
+        "entropy_per_site": 0.46947,
+        "step_survival_sigma": 0.23548,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 22,
+        "canonical_count": 3837,
+        "labeled_count": 23022,
+        "entropy_per_site": 0.41557,
+        "step_survival_sigma": 0.15176,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 23,
+        "canonical_count": 1448,
+        "labeled_count": 8688,
+        "entropy_per_site": 0.35894,
+        "step_survival_sigma": 0.12579,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 24,
+        "canonical_count": 467,
+        "labeled_count": 2802,
+        "entropy_per_site": 0.30106,
+        "step_survival_sigma": 0.1075,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 25,
+        "canonical_count": 52,
+        "labeled_count": 312,
+        "entropy_per_site": 0.2091,
+        "step_survival_sigma": 0.03712,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 26,
+        "canonical_count": 8,
+        "labeled_count": 48,
+        "entropy_per_site": 0.13553,
+        "step_survival_sigma": 0.05128,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 27,
+        "canonical_count": 0,
+        "labeled_count": 0,
+        "entropy_per_site": 0.0,
+        "step_survival_sigma": 0.0,
+        "source": "EXACT_DFS"
+      }
+    ],
+    "(2,4)": [
+      {
+        "N": 1,
+        "canonical_count": 1,
+        "labeled_count": 2,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 2,
+        "canonical_count": 2,
+        "labeled_count": 4,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 3,
+        "canonical_count": 4,
+        "labeled_count": 8,
+        "entropy_per_site": 1.0,
+        "step_survival_sigma": 1.0,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 4,
+        "canonical_count": 7,
+        "labeled_count": 14,
+        "entropy_per_site": 0.95184,
+        "step_survival_sigma": 0.875,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 5,
+        "canonical_count": 13,
+        "labeled_count": 26,
+        "entropy_per_site": 0.94009,
+        "step_survival_sigma": 0.92857,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 6,
+        "canonical_count": 24,
+        "labeled_count": 48,
+        "entropy_per_site": 0.93083,
+        "step_survival_sigma": 0.92308,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 7,
+        "canonical_count": 39,
+        "labeled_count": 78,
+        "entropy_per_site": 0.89791,
+        "step_survival_sigma": 0.8125,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 8,
+        "canonical_count": 66,
+        "labeled_count": 132,
+        "entropy_per_site": 0.88055,
+        "step_survival_sigma": 0.84615,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 9,
+        "canonical_count": 115,
+        "labeled_count": 230,
+        "entropy_per_site": 0.87172,
+        "step_survival_sigma": 0.87121,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 10,
+        "canonical_count": 178,
+        "labeled_count": 356,
+        "entropy_per_site": 0.84757,
+        "step_survival_sigma": 0.77391,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 11,
+        "canonical_count": 274,
+        "labeled_count": 548,
+        "entropy_per_site": 0.82709,
+        "step_survival_sigma": 0.76966,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 12,
+        "canonical_count": 421,
+        "labeled_count": 842,
+        "entropy_per_site": 0.80981,
+        "step_survival_sigma": 0.76825,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 13,
+        "canonical_count": 539,
+        "labeled_count": 1078,
+        "entropy_per_site": 0.77493,
+        "step_survival_sigma": 0.64014,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 14,
+        "canonical_count": 672,
+        "labeled_count": 1344,
+        "entropy_per_site": 0.74231,
+        "step_survival_sigma": 0.62338,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 15,
+        "canonical_count": 882,
+        "labeled_count": 1764,
+        "entropy_per_site": 0.71898,
+        "step_survival_sigma": 0.65625,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 16,
+        "canonical_count": 872,
+        "labeled_count": 1744,
+        "entropy_per_site": 0.67301,
+        "step_survival_sigma": 0.49433,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 17,
+        "canonical_count": 925,
+        "labeled_count": 1850,
+        "entropy_per_site": 0.63843,
+        "step_survival_sigma": 0.53039,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 18,
+        "canonical_count": 974,
+        "labeled_count": 1948,
+        "entropy_per_site": 0.6071,
+        "step_survival_sigma": 0.52649,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 19,
+        "canonical_count": 854,
+        "labeled_count": 1708,
+        "entropy_per_site": 0.56516,
+        "step_survival_sigma": 0.4384,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 20,
+        "canonical_count": 721,
+        "labeled_count": 1442,
+        "entropy_per_site": 0.52469,
+        "step_survival_sigma": 0.42213,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 21,
+        "canonical_count": 671,
+        "labeled_count": 1342,
+        "entropy_per_site": 0.49477,
+        "step_survival_sigma": 0.46533,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 22,
+        "canonical_count": 516,
+        "labeled_count": 1032,
+        "entropy_per_site": 0.45506,
+        "step_survival_sigma": 0.3845,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 23,
+        "canonical_count": 351,
+        "labeled_count": 702,
+        "entropy_per_site": 0.4111,
+        "step_survival_sigma": 0.34012,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 24,
+        "canonical_count": 262,
+        "labeled_count": 524,
+        "entropy_per_site": 0.37639,
+        "step_survival_sigma": 0.37322,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 25,
+        "canonical_count": 158,
+        "labeled_count": 316,
+        "entropy_per_site": 0.33215,
+        "step_survival_sigma": 0.30153,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 26,
+        "canonical_count": 84,
+        "labeled_count": 168,
+        "entropy_per_site": 0.28432,
+        "step_survival_sigma": 0.26582,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 27,
+        "canonical_count": 68,
+        "labeled_count": 136,
+        "entropy_per_site": 0.2625,
+        "step_survival_sigma": 0.40476,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 28,
+        "canonical_count": 68,
+        "labeled_count": 136,
+        "entropy_per_site": 0.25312,
+        "step_survival_sigma": 0.5,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 29,
+        "canonical_count": 72,
+        "labeled_count": 144,
+        "entropy_per_site": 0.24724,
+        "step_survival_sigma": 0.52941,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 30,
+        "canonical_count": 76,
+        "labeled_count": 152,
+        "entropy_per_site": 0.2416,
+        "step_survival_sigma": 0.52778,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 31,
+        "canonical_count": 80,
+        "labeled_count": 160,
+        "entropy_per_site": 0.23619,
+        "step_survival_sigma": 0.52632,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 32,
+        "canonical_count": 84,
+        "labeled_count": 168,
+        "entropy_per_site": 0.23101,
+        "step_survival_sigma": 0.525,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 33,
+        "canonical_count": 88,
+        "labeled_count": 176,
+        "entropy_per_site": 0.22604,
+        "step_survival_sigma": 0.52381,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 34,
+        "canonical_count": 14,
+        "labeled_count": 28,
+        "entropy_per_site": 0.14139,
+        "step_survival_sigma": 0.07955,
+        "source": "EXACT_DFS"
+      },
+      {
+        "N": 35,
+        "canonical_count": 0,
+        "labeled_count": 0,
+        "entropy_per_site": 0.0,
+        "step_survival_sigma": 0.0,
+        "source": "EXACT_DFS"
+      }
+    ]
+  },
+  "near_threshold_probes": {
+    "(4,3)_N75_sample": 0,
+    "(2,5)_N177": {
+      "N": 177,
+      "status": "CAPPED",
+      "exhausted": false,
+      "canonical_count": 1000,
+      "labeled_count": null,
+      "time": 3.1202
+    }
+  },
+  "extremal_geometry": {
+    "(2,3)_N8": {
+      "witness_count": 3,
+      "N": 8,
+      "total_vertex_pairs": 28,
+      "equal_backbone_pairs": 0,
+      "unequal_backbone_pairs": 4,
+      "backbone_fraction": 0.1429,
+      "strict_palindrome_count": 2,
+      "sr_reflection_self_dual_count": 3,
+      "sr_self_dual_fraction": 1.0,
+      "expected_ksum_period_m_star": 4,
+      "lag_m_star_mean_agreement": 0.6667,
+      "top_5_mean_lags": [
+        [
+          4,
+          0.6667
+        ],
+        [
+          3,
+          0.5333
+        ],
+        [
+          1,
+          0.381
+        ],
+        [
+          2,
+          0.2222
+        ]
+      ],
+      "argmax_lag_histogram": [
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "class_size_distributions": [
+        [
+          "[4, 4]",
+          3
+        ]
+      ]
+    },
+    "(3,3)_N26": {
+      "witness_count": 8,
+      "N": 26,
+      "total_vertex_pairs": 325,
+      "equal_backbone_pairs": 0,
+      "unequal_backbone_pairs": 44,
+      "backbone_fraction": 0.1354,
+      "strict_palindrome_count": 2,
+      "sr_reflection_self_dual_count": 2,
+      "sr_self_dual_fraction": 0.25,
+      "expected_ksum_period_m_star": 13,
+      "lag_m_star_mean_agreement": 0.2692,
+      "top_5_mean_lags": [
+        [
+          12,
+          0.5179
+        ],
+        [
+          9,
+          0.3824
+        ],
+        [
+          3,
+          0.3696
+        ],
+        [
+          5,
+          0.369
+        ],
+        [
+          11,
+          0.3333
+        ]
+      ],
+      "argmax_lag_histogram": [
+        [
+          12,
+          7
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "class_size_distributions": [
+        [
+          "[8, 9, 9]",
+          4
+        ],
+        [
+          "[8, 8, 10]",
+          4
+        ]
+      ]
+    },
+    "(2,4)_N34": {
+      "witness_count": 14,
+      "N": 34,
+      "total_vertex_pairs": 561,
+      "equal_backbone_pairs": 210,
+      "unequal_backbone_pairs": 225,
+      "backbone_fraction": 0.7754,
+      "strict_palindrome_count": 0,
+      "sr_reflection_self_dual_count": 4,
+      "sr_self_dual_fraction": 0.2857,
+      "expected_ksum_period_m_star": 11,
+      "lag_m_star_mean_agreement": 0.9255,
+      "top_5_mean_lags": [
+        [
+          11,
+          0.9255
+        ],
+        [
+          15,
+          0.5263
+        ],
+        [
+          4,
+          0.5
+        ],
+        [
+          8,
+          0.5
+        ],
+        [
+          13,
+          0.4762
+        ]
+      ],
+      "argmax_lag_histogram": [
+        [
+          11,
+          14
+        ]
+      ],
+      "class_size_distributions": [
+        [
+          "[16, 18]",
+          8
+        ],
+        [
+          "[17, 17]",
+          6
+        ]
+      ]
+    },
+    "(4,3)_N75_sample": {
+      "witness_count": 0,
+      "N": 75
+    },
+    "(2,5)_N177_sample": {
+      "witness_count": 1000,
+      "N": 177,
+      "total_vertex_pairs": 15576,
+      "equal_backbone_pairs": 6563,
+      "unequal_backbone_pairs": 6640,
+      "backbone_fraction": 0.8477,
+      "strict_palindrome_count": 0,
+      "sr_reflection_self_dual_count": 0,
+      "sr_self_dual_fraction": 0.0,
+      "expected_ksum_period_m_star": 44,
+      "lag_m_star_mean_agreement": 0.9489,
+      "top_5_mean_lags": [
+        [
+          44,
+          0.9489
+        ],
+        [
+          88,
+          0.94
+        ],
+        [
+          58,
+          0.5558
+        ],
+        [
+          62,
+          0.5553
+        ],
+        [
+          42,
+          0.5547
+        ]
+      ],
+      "argmax_lag_histogram": [
+        [
+          44,
+          656
+        ],
+        [
+          88,
+          344
+        ]
+      ],
+      "class_size_distributions": [
+        [
+          "[88, 89]",
+          462
+        ],
+        [
+          "[87, 90]",
+          363
+        ],
+        [
+          "[86, 91]",
+          151
+        ],
+        [
+          "[85, 92]",
+          23
+        ],
+        [
+          "[84, 93]",
+          1
+        ]
+      ]
+    }
+  },
+  "szemeredi_rk": {
+    "r_3(8)": {
+      "N": 8,
+      "k": 3,
+      "status": "EXACT_DUAL",
+      "r_k": 4,
+      "unsat_bound_tested": 5,
+      "cadical_totalizer_time": 0.1862,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.173,
+      "witness": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    "r_3(26)": {
+      "N": 26,
+      "k": 3,
+      "status": "EXACT_DUAL",
+      "r_k": 11,
+      "unsat_bound_tested": 12,
+      "cadical_totalizer_time": 0.2055,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.2034,
+      "witness": [
+        0,
+        1,
+        4,
+        6,
+        10,
+        15,
+        17,
+        18,
+        22,
+        23,
+        25
+      ]
+    },
+    "r_3(37)": {
+      "N": 37,
+      "k": 3,
+      "status": "EXACT_DUAL",
+      "r_k": 14,
+      "unsat_bound_tested": 15,
+      "cadical_totalizer_time": 0.2509,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.2289,
+      "witness": [
+        1,
+        2,
+        5,
+        7,
+        10,
+        11,
+        14,
+        16,
+        24,
+        28,
+        29,
+        33,
+        35,
+        36
+      ]
+    },
+    "r_3(75)": {
+      "N": 75,
+      "k": 3,
+      "status": "LOWER_BOUND_ONLY",
+      "r_k_ge": 21,
+      "unknown_at": 22,
+      "time": 12.0,
+      "witness": null
+    },
+    "r_4(11)": {
+      "N": 11,
+      "k": 4,
+      "status": "EXACT_DUAL",
+      "r_k": 8,
+      "unsat_bound_tested": 9,
+      "cadical_totalizer_time": 0.1844,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.1861,
+      "witness": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ]
+    },
+    "r_4(34)": {
+      "N": 34,
+      "k": 4,
+      "status": "EXACT_DUAL",
+      "r_k": 20,
+      "unsat_bound_tested": 21,
+      "cadical_totalizer_time": 0.1954,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.2114,
+      "witness": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        15,
+        16,
+        18,
+        19,
+        20,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32,
+        33
+      ]
+    },
+    "r_5(44)": {
+      "N": 44,
+      "k": 5,
+      "status": "EXACT_DUAL",
+      "r_k": 32,
+      "unsat_bound_tested": 33,
+      "cadical_totalizer_time": 0.2087,
+      "glucose_seqcounter_status": "UNSAT",
+      "glucose_seqcounter_time": 0.2137,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43
+      ]
+    }
+  },
+  "partition_utilization": [
+    {
+      "r": 2,
+      "k": 3,
+      "W": 9,
+      "N_star": 8,
+      "r_k_N_star": 4,
+      "r_k_lower_if_open": null,
+      "pigeonhole_ceiling": 8,
+      "partition_utilization_eta": 1.0
+    },
+    {
+      "r": 3,
+      "k": 3,
+      "W": 27,
+      "N_star": 26,
+      "r_k_N_star": 11,
+      "r_k_lower_if_open": null,
+      "pigeonhole_ceiling": 33,
+      "partition_utilization_eta": 0.7879
+    },
+    {
+      "r": 4,
+      "k": 3,
+      "W": 76,
+      "N_star": 75,
+      "r_k_N_star": null,
+      "r_k_lower_if_open": 21,
+      "pigeonhole_ceiling": null,
+      "partition_utilization_eta": null
+    },
+    {
+      "r": 2,
+      "k": 4,
+      "W": 35,
+      "N_star": 34,
+      "r_k_N_star": 20,
+      "r_k_lower_if_open": null,
+      "pigeonhole_ceiling": 40,
+      "partition_utilization_eta": 0.85
+    }
+  ],
+  "extremal_samples": {
+    "w23_8": [
+      "01100110",
+      "01011010",
+      "00110011"
+    ],
+    "w33_26_all": [
+      "01011002112120022002121120",
+      "01011002112120022002121121",
+      "01001012211221010012200202",
+      "01011210020221211010220022",
+      "00121002021122112020012100",
+      "00112002021122112020021100",
+      "01221210011001212210022020",
+      "00110012122020010112022121"
+    ],
+    "w24_34_all": [
+      "0010001110110100011101001000111011",
+      "0010001110100100011101001000111011",
+      "0010001110100100011101101000111011",
+      "0010001110110100011101101000111011",
+      "0101110001001011100010110111000101",
+      "0101110001011011100010110111000101",
+      "0101110001001011100010010111000101",
+      "0101110001011011100010010111000101",
+      "0010001110110100011101001000111010",
+      "0101110001011011100010010111000100",
+      "0101110001011011100010110111000100",
+      "0101110001001011100010110111000100",
+      "0010001110110100011101101000111010",
+      "0010001110100100011101101000111010"
+    ],
+    "w43_75_sample": [],
+    "w25_177_sample": [
+      "011011110111100010111000010000100101110100010110111101111000101110000100001000011101000111101111011010001011101001000010000111010001011011110110100010111000010000100101110100010",
+      "000100001000011101000111101111011010001011101001000010000111010001111011110111100010111000010000100101110100010110111101111000101110100100001001011101000111101111011010001011101",
+      "011011110110100010111000010000100101110100010110111101111000101110000100001000011101000111101111011010001011101001000010000111010001011011110110100010111000010000100101110100010",
+      "011011110111100010111010010000100101110100010110111101111000101110000100001000011101000111101111011010001011101001000010000111010001011011110110100010111000010000100101110100010",
+      "011011110110100010111010010000100101110100010110111101111000101110000100001000011101000111101111011010001011101001000010000111010001011011110110100010111000010000100101110100010"
+    ]
+  }
+}

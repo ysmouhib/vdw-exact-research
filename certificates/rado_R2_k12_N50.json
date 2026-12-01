@@ -1,0 +1,21 @@
+{
+  "kind": "gallai-or-rado-homothet-coloring",
+  "name": "R2(z+12x=13y)",
+  "shapes": [
+    [
+      0,
+      1,
+      13
+    ],
+    [
+      0,
+      12,
+      13
+    ]
+  ],
+  "r": 2,
+  "N": 50,
+  "coloring": "10101010101001010101010110010101010101101010101010",
+  "sha256": "ced4e02f37a67b7f66528378ccdafbbfe81933935e4b1e33723a376e1ae38fb6",
+  "method": "closed_form_theorem"
+}

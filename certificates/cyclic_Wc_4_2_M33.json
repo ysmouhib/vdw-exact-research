@@ -1,0 +1,10 @@
+{
+  "kind": "cyclic-van-der-Waerden-coloring",
+  "r": 2,
+  "k": 4,
+  "M": 33,
+  "lower_bound": "W_c(4,2) > 33",
+  "coloring": "000101101110001011011100010110111",
+  "sha256_coloring": "9376aecb81cdb62a6f53e4fb89a59976ba95c41bfe0a66c5fa4683690516aaf7",
+  "injective_cyclic_aps": 0
+}

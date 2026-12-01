@@ -1,0 +1,21 @@
+{
+  "kind": "gallai-or-rado-homothet-coloring",
+  "name": "R2(z+7x=8y)",
+  "shapes": [
+    [
+      0,
+      1,
+      8
+    ],
+    [
+      0,
+      7,
+      8
+    ]
+  ],
+  "r": 2,
+  "N": 32,
+  "coloring": "10101010101010100101010101010101",
+  "sha256": "1649abf429cba8c050fc27f95da7590d438c6c4e0736c7b60a0a0816edb870fd",
+  "method": "cdcl_exact(cadical195)"
+}

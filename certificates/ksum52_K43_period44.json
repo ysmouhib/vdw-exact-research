@@ -1,0 +1,11 @@
+{
+  "kind": "restricted-gap-periodic-palette",
+  "t": 5,
+  "r": 2,
+  "K": 43,
+  "period": 44,
+  "palette": "01111011110111100010111000010000100001110100",
+  "sha256_palette": "579edabc81fa2042e63a1ae295d6b0172ab39508ea79260d71d0b6d5c843aba0",
+  "bad_5ap_gap_le_K": 0,
+  "upper_bound_W25": 178
+}

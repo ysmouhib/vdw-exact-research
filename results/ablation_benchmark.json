@@ -1,0 +1,305 @@
+{
+  "sparse_2forcing": true,
+  "records": [
+    {
+      "instance": "W(3,3)=27",
+      "config": "C0_ysmouhib_baseline",
+      "vars": 81,
+      "clauses": 696,
+      "status": "UNSAT",
+      "time_s": 0.2242,
+      "conflicts": 2275,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(3,3)=27",
+      "config": "C1_linear_center_out",
+      "vars": 105,
+      "clauses": 716,
+      "status": "UNSAT",
+      "time_s": 0.2026,
+      "conflicts": 989,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(3,3)=27",
+      "config": "C2_center_out_Z2",
+      "vars": 158,
+      "clauses": 984,
+      "status": "UNSAT",
+      "time_s": 0.1976,
+      "conflicts": 424,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(3,3)=27",
+      "config": "C3_dyadic_center_Z2",
+      "vars": 158,
+      "clauses": 984,
+      "status": "UNSAT",
+      "time_s": 0.1876,
+      "conflicts": 429,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(3,3)=27",
+      "config": "C4_full_cuts_center_Z2",
+      "vars": 1880,
+      "clauses": 11898,
+      "status": "UNSAT",
+      "time_s": 0.2117,
+      "conflicts": 423,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "R3(z+2x=3y)=29",
+      "config": "C0_ysmouhib_baseline",
+      "vars": 87,
+      "clauses": 959,
+      "status": "UNSAT",
+      "time_s": 0.1997,
+      "conflicts": 1378,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "R3(z+2x=3y)=29",
+      "config": "C1_linear_center_out",
+      "vars": 113,
+      "clauses": 981,
+      "status": "UNSAT",
+      "time_s": 0.2042,
+      "conflicts": 933,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "R3(z+2x=3y)=29",
+      "config": "C2_center_out_Z2",
+      "vars": 166,
+      "clauses": 1249,
+      "status": "UNSAT",
+      "time_s": 0.1821,
+      "conflicts": 691,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "R3(z+2x=3y)=29",
+      "config": "C3_dyadic_center_Z2",
+      "vars": 166,
+      "clauses": 1249,
+      "status": "UNSAT",
+      "time_s": 0.1928,
+      "conflicts": 509,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "R3(z+2x=3y)=29",
+      "config": "C4_full_cuts_center_Z2",
+      "vars": 2146,
+      "clauses": 11113,
+      "status": "UNSAT",
+      "time_s": 0.2359,
+      "conflicts": 523,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,1,4})=57",
+      "config": "C0_ysmouhib_baseline",
+      "vars": 171,
+      "clauses": 1533,
+      "status": "UNSAT",
+      "time_s": 4.5929,
+      "conflicts": 119887,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,1,4})=57",
+      "config": "C1_linear_center_out",
+      "vars": 225,
+      "clauses": 1583,
+      "status": "UNSAT",
+      "time_s": 3.3919,
+      "conflicts": 92803,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,1,4})=57",
+      "config": "C4_full_cuts_center_Z2",
+      "vars": 7707,
+      "clauses": 41057,
+      "status": "UNSAT",
+      "time_s": 12.6294,
+      "conflicts": 106344,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C0_ysmouhib_baseline",
+      "vars": 231,
+      "clauses": 2204,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C1_linear_center_out",
+      "vars": 305,
+      "clauses": 2274,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C4_full_cuts_center_Z2",
+      "vars": 13877,
+      "clauses": 74790,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C2_center_out_Z2_portfolio",
+      "vars": 305,
+      "clauses": 2274,
+      "status": "UNSAT",
+      "time_s": 25.3961,
+      "conflicts": 725140,
+      "solver": "glucose42"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C4_full_cuts_center_Z2_portfolio",
+      "vars": 13877,
+      "clauses": 74790,
+      "status": "UNKNOWN",
+      "time_s": 60.0,
+      "conflicts": null,
+      "solver": "none"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C0_ysmouhib_baseline",
+      "vars": 304,
+      "clauses": 6612,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C1_linear_center_out",
+      "vars": 449,
+      "clauses": 6745,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C2_center_out_Z2",
+      "vars": 502,
+      "clauses": 7085,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C3_dyadic_center_Z2",
+      "vars": 502,
+      "clauses": 7085,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C4_full_cuts_center_Z2",
+      "vars": 18134,
+      "clauses": 118521,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C2_center_out_Z2_portfolio",
+      "vars": 502,
+      "clauses": 7085,
+      "status": "UNKNOWN",
+      "time_s": 60.0,
+      "conflicts": null,
+      "solver": "none"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C4_full_cuts_center_Z2_portfolio",
+      "vars": 18134,
+      "clauses": 118521,
+      "status": "UNKNOWN",
+      "time_s": 60.0,
+      "conflicts": null,
+      "solver": "none"
+    },
+    {
+      "instance": "G3({0,1,4})=57",
+      "config": "C5_zero_aux_cover",
+      "vars": 225,
+      "clauses": 1808,
+      "status": "UNSAT",
+      "time_s": 3.4476,
+      "conflicts": 105844,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C5_zero_aux_cover",
+      "vars": 305,
+      "clauses": 2607,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "G3({0,2,5})=77",
+      "config": "C5_zero_aux_cover_portfolio",
+      "vars": 305,
+      "clauses": 2607,
+      "status": "UNSAT",
+      "time_s": 28.5549,
+      "conflicts": 725222,
+      "solver": "glucose42"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C5_zero_aux_cover",
+      "vars": 502,
+      "clauses": 7381,
+      "status": "UNKNOWN",
+      "time_s": 40.0,
+      "conflicts": null,
+      "solver": "cadical195"
+    },
+    {
+      "instance": "W(4,3)=76",
+      "config": "C5_zero_aux_cover_portfolio",
+      "vars": 502,
+      "clauses": 7381,
+      "status": "UNKNOWN",
+      "time_s": 90.0,
+      "conflicts": null,
+      "solver": "none"
+    }
+  ]
+}

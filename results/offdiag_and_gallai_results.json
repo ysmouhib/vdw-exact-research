@@ -1,0 +1,97 @@
+{
+  "joker_deficit": {
+    "s2": {
+      "w_21_karki": {
+        "N51": "SAT",
+        "N52": "UNKNOWN",
+        "time52": 120.0,
+        "confirm52": "UNKNOWN"
+      },
+      "t20_N53": {
+        "status": "SAT",
+        "time": 2.759,
+        "solver": "gluecard4",
+        "sha256": "b9b3c788d53f13f90359340421c26e2d19840ee81b983a7463d29f74cd907900"
+      },
+      "t20_N54": {
+        "status": "UNKNOWN",
+        "time": 120.0
+      }
+    },
+    "s3": {},
+    "s4": {
+      "t1_N77": {
+        "status": "UNKNOWN",
+        "time": 60.0
+      }
+    }
+  },
+  "gallai_rado": {
+    "G3({0,1,6})": {
+      "82": {
+        "status": "UNKNOWN",
+        "solver": "none",
+        "time": 100.0
+      }
+    },
+    "G3({0,1,7})": {
+      "87": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.251,
+        "sha256": "fe4fbec1969300f1c8d11223ecfb71848434f6faca54027b5be1864bb8d0f8ec"
+      },
+      "88": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.311,
+        "sha256": "8b370156421f13a3f4ca757416d78f234b2f14a366bd20847a339b975bf389af"
+      },
+      "89": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.234,
+        "sha256": "18b6302a42b53e3e820d6fe50bff6a8629c5eae16b37cf7317ca4742ad072640"
+      },
+      "90": {
+        "status": "SAT",
+        "solver": "glucose42",
+        "time": 2.348,
+        "sha256": "4e841fa000a5d3b7c7092e70661510ef8fbeae7c132cd122e606b5f58692d49f"
+      }
+    },
+    "G3({0,2,7})": {
+      "87": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.075,
+        "sha256": "c051c66fc15d3b19a690cea855def718fc09ede685fec3929f5af0b87580d545"
+      },
+      "88": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.137,
+        "sha256": "0dcf1bc9dc865e43f60dd3a85546693c8ab992cd0ad01cb247f151cc3fdd106f"
+      },
+      "89": {
+        "status": "SAT",
+        "solver": "cadical195",
+        "time": 2.208,
+        "sha256": "68200f6482ba267ed598058260719a82b6ae77a67001902453057ebfd18c01df"
+      },
+      "90": {
+        "status": "SAT",
+        "solver": "gluecard4",
+        "time": 2.205,
+        "sha256": "45488d47bae159987fba4fc6ce29456eb64e6ec36d143442e31f9fb9a97f5153"
+      }
+    },
+    "R4(z+2x=3y)": {
+      "59": {
+        "status": "UNKNOWN",
+        "solver": "none",
+        "time": 100.0
+      }
+    }
+  }
+}

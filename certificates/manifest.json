@@ -1,0 +1,366 @@
+{
+  "certificate_count": 40,
+  "all_zero_violations": true,
+  "certificates": [
+    {
+      "file": "cyclic_Wc_3_3_M24.json",
+      "kind": "cyclic-van-der-Waerden-coloring",
+      "claim": "W_c(3,3) > 24",
+      "r": 3,
+      "N_or_period": 24,
+      "sha256": "1f9f6cf270bae19cbc0c0896b7d3b875ac04e2631396e9acf63ef198b7e6cf5b",
+      "bad": 0
+    },
+    {
+      "file": "cyclic_Wc_4_2_M33.json",
+      "kind": "cyclic-van-der-Waerden-coloring",
+      "claim": "W_c(4,2) > 33",
+      "r": 2,
+      "N_or_period": 33,
+      "sha256": "9376aecb81cdb62a6f53e4fb89a59976ba95c41bfe0a66c5fa4683690516aaf7",
+      "bad": 0
+    },
+    {
+      "file": "cyclic_Wc_5_2_M176.json",
+      "kind": "cyclic-van-der-Waerden-coloring",
+      "claim": "W_c(5,2) > 176",
+      "r": 2,
+      "N_or_period": 176,
+      "sha256": "2117bf79668c4713cb19cf7f1ec62e7a4d28e8bf9c458c961f3d3455b95efc02",
+      "bad": 0
+    },
+    {
+      "file": "frontier_G3_0_1_7_N96.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "G3({0,1,7}) > 96",
+      "r": 3,
+      "N_or_period": 96,
+      "sha256": "7818ec17d662c7164e70915f4d0ce21f16ef8726d010f1a4222c0ed2fe89fe5c",
+      "bad": 0
+    },
+    {
+      "file": "frontier_G3_0_2_7_N100.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "G3({0,2,7}) > 100",
+      "r": 3,
+      "N_or_period": 100,
+      "sha256": "1671086006c8e406c67b86a4e33f4b4b310b99e217bb2934b25b4df4707c9b43",
+      "bad": 0
+    },
+    {
+      "file": "frontier_G4_0_1_3_N96.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "G4({0,1,3}) > 96",
+      "r": 4,
+      "N_or_period": 96,
+      "sha256": "a1a61080bb46401f0ead4b1ab7cfeeaee4e7ebd5a2679f78dca21fd071fa2e78",
+      "bad": 0
+    },
+    {
+      "file": "ksum33_K11_period12.json",
+      "kind": "restricted-gap-periodic-palette",
+      "claim": "kappa_sum(3,3) >= 11",
+      "r": 3,
+      "N_or_period": 12,
+      "sha256": "9c6a2c0f3501ab9d6c484940ad973c6f68620cf526bdd36c63e8bfd6adb62bff",
+      "bad": 0
+    },
+    {
+      "file": "ksum34_period37.json",
+      "kind": "restricted-gap-periodic-palette",
+      "claim": "kappa_sum(3,4) >= 36",
+      "r": 4,
+      "N_or_period": 37,
+      "sha256": "d4c865724513c943af2b4ae47dca6ab96ea080c0e864523002de1da99fa117a0",
+      "bad": 0
+    },
+    {
+      "file": "ksum43_period97.json",
+      "kind": "restricted-gap-periodic-palette",
+      "claim": "kappa_sum(4,3) >= 96",
+      "r": 3,
+      "N_or_period": 97,
+      "sha256": "724e32067b6842824ee90ff7769511508b5849a0f5fb1a9a7db135f261ad7ac5",
+      "bad": 0
+    },
+    {
+      "file": "ksum52_K43_period44.json",
+      "kind": "restricted-gap-periodic-palette",
+      "claim": "kappa_sum(5,2) >= 43",
+      "r": 2,
+      "N_or_period": 44,
+      "sha256": "579edabc81fa2042e63a1ae295d6b0172ab39508ea79260d71d0b6d5c843aba0",
+      "bad": 0
+    },
+    {
+      "file": "ksum62_K225_period226.json",
+      "kind": "restricted-gap-periodic-palette",
+      "claim": "kappa_sum(6,2) >= 225",
+      "r": 2,
+      "N_or_period": 226,
+      "sha256": "bf8b3d5ff8ae7418334c9750103ba471c0b321e5e9fa4a217a1a8dcf8e1be378",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w10_2x7_3x3_N55.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(10; [3, 3, 3, 2, 2, 2, 2, 2, 2, 2]) > 55",
+      "r": 10,
+      "N_or_period": 55,
+      "sha256": "180547a00d387af66d611ebcad90ded21eb06c7283983dd4140a3792927f749a",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w10_2x8_4_4_N68.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(10; [4, 4, 2, 2, 2, 2, 2, 2, 2, 2]) > 68",
+      "r": 10,
+      "N_or_period": 68,
+      "sha256": "d8c12d709e76a11be4f5725e5ad4f9eca7aeeaa9919fdc3c5f6505ce7d922091",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w11_2x8_3x3_N56.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(11; [3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2]) > 56",
+      "r": 11,
+      "N_or_period": 56,
+      "sha256": "b9e6b1fa7e1cb539e372f1e88a2d0db82d4087eba221e1ab04f84b019dfca8b2",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w22_2x20_3_3_N53.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(22; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 53",
+      "r": 22,
+      "N_or_period": 53,
+      "sha256": "5aaf268d0b54230a326e11b6fdbad0d798406cf34c7324dd7b919a568bda8553",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w23_2x21_3_3_N56.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(23; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 56",
+      "r": 23,
+      "N_or_period": 56,
+      "sha256": "4fb2be3e66c5421fc46d825e1f1dd60fe37bcdb5b4ab1d15ea237dc7c7bd5e67",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w24_2x22_3_3_N57.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(24; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 57",
+      "r": 24,
+      "N_or_period": 57,
+      "sha256": "cef70583fa8eb9994b33dc631df51b8d606b6434d788b5ad897000f8feffc133",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w25_2x23_3_3_N58.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(25; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 58",
+      "r": 25,
+      "N_or_period": 58,
+      "sha256": "ddecb880d2205456ce024bc3dc0e5be28a859b03d766108f2d732bf273362df7",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w26_2x24_3_3_N61.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(26; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 61",
+      "r": 26,
+      "N_or_period": 61,
+      "sha256": "781cbfb69609dc8fd10cb4a3140f45e280662336811f61f21ea34a1b58906715",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w27_2x25_3_3_N62.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(27; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 62",
+      "r": 27,
+      "N_or_period": 62,
+      "sha256": "9db18a216a796261a384741056ff9add2eb0595fe0bc51dced8ea8e0c3283e64",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w28_2x26_3_3_N63.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(28; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 63",
+      "r": 28,
+      "N_or_period": 63,
+      "sha256": "c46ca8c79012c74a0e27c34f0ada5dd80e491e32b8e663509166751ebcbf244a",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w29_2x27_3_3_N64.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(29; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 64",
+      "r": 29,
+      "N_or_period": 64,
+      "sha256": "370a7063d03b2c43d19664607d8a680ae230b8b7fb8bf1d659891b62d224f059",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w30_2x28_3_3_N67.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(30; [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) > 67",
+      "r": 30,
+      "N_or_period": 67,
+      "sha256": "f993cf48b09a6d809392b906b3fc1dcf7f0ee0635deb70a9e3ff393424c299dd",
+      "bad": 0
+    },
+    {
+      "file": "offdiag_w9_2x7_4_4_N67.json",
+      "kind": "off-diagonal-vdw-coloring",
+      "claim": "w(9; [4, 4, 2, 2, 2, 2, 2, 2, 2]) > 67",
+      "r": 9,
+      "N_or_period": 67,
+      "sha256": "e49e920b5e2207d6c86d70859000ddee8568bdf4b95b2e39cde92dfb4c93827b",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k10_N44.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+10x=11y) > 44",
+      "r": 2,
+      "N_or_period": 44,
+      "sha256": "b6c0cfc2ff43787720ed03c4985c8248ec670e0cf957d5c0a17dee5108cc0936",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k11_N48.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+11x=12y) > 48",
+      "r": 2,
+      "N_or_period": 48,
+      "sha256": "6ea0e0a0bb077b5a0f4db90b7fee85cc091cecb9e0f19976571ca80c964b7b17",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k12_N50.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+12x=13y) > 50",
+      "r": 2,
+      "N_or_period": 50,
+      "sha256": "ced4e02f37a67b7f66528378ccdafbbfe81933935e4b1e33723a376e1ae38fb6",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k4_N18.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+4x=5y) > 18",
+      "r": 2,
+      "N_or_period": 18,
+      "sha256": "c904768dabee362adb877594a4cff6e25f9182d24e28c83cb83a9865629723cd",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k6_N28.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+6x=7y) > 28",
+      "r": 2,
+      "N_or_period": 28,
+      "sha256": "338ef481791780ba52629b8fabd093d8279314d2b592e9e15a41a79537291bc5",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k7_N32.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+7x=8y) > 32",
+      "r": 2,
+      "N_or_period": 32,
+      "sha256": "1649abf429cba8c050fc27f95da7590d438c6c4e0736c7b60a0a0816edb870fd",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k8_N34.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+8x=9y) > 34",
+      "r": 2,
+      "N_or_period": 34,
+      "sha256": "0221879ca47e504d440e4dc2d92109f7e9d2e30dc41d0f17f25da06cb80bf5d7",
+      "bad": 0
+    },
+    {
+      "file": "rado_R2_k9_N40.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R2(z+9x=10y) > 40",
+      "r": 2,
+      "N_or_period": 40,
+      "sha256": "89f046bf42e1583aacf78c6afb77beb94e6b7afa804ec917053ac024af2d1a82",
+      "bad": 0
+    },
+    {
+      "file": "rado_R3_k6_N68.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R3(z+6x=7y) > 68",
+      "r": 3,
+      "N_or_period": 68,
+      "sha256": "0f0f6a3524dc5a8b20ba5091b028e8840ce6cd393133d5249b0515bf6df36bef",
+      "bad": 0
+    },
+    {
+      "file": "rado_R3_k7_N96.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R3(z+7x=8y) > 96",
+      "r": 3,
+      "N_or_period": 96,
+      "sha256": "65711b2a45f0c3106ff8ff1a8079bd34a322a23a4c4316fdc1523f6e29e52123",
+      "bad": 0
+    },
+    {
+      "file": "rado_R3_k8_N89.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R3(z+8x=9y) > 89",
+      "r": 3,
+      "N_or_period": 89,
+      "sha256": "e454d0535ac72c27fb333360984b2cdaf16e6e48fde7ce73e191b2916b34749a",
+      "bad": 0
+    },
+    {
+      "file": "W_10_4_N48894.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(10,4) > 48894",
+      "r": 10,
+      "N_or_period": 48894,
+      "sha256": "693764c8c2bbb3581d2f21631e392613f1d93ac4712a8b19b495940a800508ad",
+      "bad": 0
+    },
+    {
+      "file": "W_11_4_N107562.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(11,4) > 107562",
+      "r": 11,
+      "N_or_period": 107562,
+      "sha256": "ab9814d8bf36393e9f27fea1fee5ea0e2c0a312228a307c4a27ca1405d2cf17b",
+      "bad": 0
+    },
+    {
+      "file": "W_12_4_N110807.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(12,4) > 110807",
+      "r": 12,
+      "N_or_period": 110807,
+      "sha256": "426f486b899227399c1822e7ac7cabdd2048f268b4b52950d3367d5f670a4091",
+      "bad": 0
+    },
+    {
+      "file": "W_8_4_N11867.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(8,4) > 11867",
+      "r": 8,
+      "N_or_period": 11867,
+      "sha256": "b8ce8bf1675148dfcb6d15eeabf1a18d87f8384e906c2cfd812627b6f49dfcbc",
+      "bad": 0
+    },
+    {
+      "file": "W_9_4_N29515.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(9,4) > 29515",
+      "r": 9,
+      "N_or_period": 29515,
+      "sha256": "01926ecad01edae63f68ac42dda0f319beaafbcb51d9c482b9f782ad8c9bfb5b",
+      "bad": 0
+    }
+  ]
+}

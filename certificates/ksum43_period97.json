@@ -1,0 +1,15 @@
+{
+  "kind": "restricted-gap-periodic-palette",
+  "t": 4,
+  "r": 3,
+  "K": 96,
+  "period": 97,
+  "prime": 97,
+  "primitive_root": 5,
+  "z0": 0,
+  "palette": "0011212102220122120002021220010120021112110110002200011011211120021010022120200021221022201212110",
+  "sha256_palette": "724e32067b6842824ee90ff7769511508b5849a0f5fb1a9a7db135f261ad7ac5",
+  "pairs_checked": 9312,
+  "bad_gap_le_96": 0,
+  "upper_bound_W34": 293
+}

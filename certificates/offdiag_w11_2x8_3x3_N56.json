@@ -1,0 +1,24 @@
+{
+  "kind": "off-diagonal-vdw-coloring",
+  "ks": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "r": 11,
+  "N": 56,
+  "coloring": "3012212201001012202201041156078119A120020012122120012012",
+  "sha256_coloring": "b9e6b1fa7e1cb539e372f1e88a2d0db82d4087eba221e1ab04f84b019dfca8b2",
+  "bad": 0,
+  "t": 8,
+  "s": 3,
+  "method": "lean_joker_sat"
+}

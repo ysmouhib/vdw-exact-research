@@ -1,0 +1,21 @@
+{
+  "kind": "gallai-or-rado-homothet-coloring",
+  "name": "R2(z+4x=5y)",
+  "shapes": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      0,
+      4,
+      5
+    ]
+  ],
+  "r": 2,
+  "N": 18,
+  "coloring": "101001011001011010",
+  "sha256": "c904768dabee362adb877594a4cff6e25f9182d24e28c83cb83a9865629723cd",
+  "method": "closed_form_theorem"
+}
