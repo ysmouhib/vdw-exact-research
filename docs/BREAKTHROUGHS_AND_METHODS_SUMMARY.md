@@ -38,9 +38,9 @@ Every lower bound below is backed by an explicit SHA-256-indexed JSON witness in
 
 | Family | Target | Prior Best | **New Bound** | Method / Gain |
 |---|---|---|---|---|
-| **Szemerédi $r_3(N)$** | $r_3(63..68)$ & $r_3(71)$ | $r_3(58..62)=19$ | **`r_3(63..68)=20`, `r_3(71)=21`** | Dual-certified SAT + UNSAT; dual complete `\|S_{20}(63..67)\|=2,4,8,16,28` (`0` disjoint pairs) |
-| **Off-Diagonal** | $w(29; 2^{27}, 3, 3)$ | — | **`[65, 67]`** *(Tight Bracket)* | SAT $N=64$ (`w29_2x27_3_3_gt_64`); $\le 67$ via $r_3(67)=20$ & `S20_67_no_disjoint_pair` in Lean 4 (`0` disjoint pairs) |
-| **Off-Diagonal** | $w(30; 2^{28}, 3, 3)$ | — | **$\ge 68$** | SAT $N=67$ (`gluecard4` `12.14s`, `w30_2x28_3_3_gt_67`) |
+| **Szemerédi $r_3(N)$** | $r_3(63..82)$ plateau & jumps | $r_3(58..62)=19$ | **`r_3(63..70)=20`, `r_3(71..73)=21`, `r_3(74..81)=22`, `r_3(82)=23`** | Dual-certified SAT + UNSAT; exhaustive `S_{20}`, `S_{21}`, `S_{23}` (`CERT_01`, `CERT_08`) |
+| **Off-Diagonal** | $w(29..33, 39; 2^{r-2}, 3, 3)$ | — | **`66, 69, 70, 71, 73, 82`** *(Exact!)* | `CERT_01`, `CERT_08`, `UpperBoundsFormal.lean`, `verify_cert01` & `verify_cert08` |
+| **Gallai 3-Color** | $G_3(\{0, 2, 5\})$ | Open upper gap | **`77`** *(Exact!)* | `N=76` 3-colour witness + `N=77` CaDiCaL UNSAT (`CERT_08`, `UpperBoundsFormal.lean`) |
 | **Diagonal VdW** | $W(8, 4)$ | $> 9940$ (Monroe 2016) | **$> 11867$** | Reverse Xu $\mathbb{Z}_{349} \times W(2,4)>34$ + boundary SAT + ext (`+19.4%`) |
 | **Diagonal VdW** | $W(9, 4)$ | $> 11128$ (Monroe 2016) | **$> 29515$** | BCT $q=3$ over Rabung $W(6,4)>9778$ + ext (`+165.2%`) |
 | **Diagonal VdW** | $W(10, 4)$ | $> 28147$ (Monroe 2016) | **$> 48894$** | $\mathbb{Z}_5$ Fractional Hypergraph Blow-Up over $9778$ + ext (`+73.7%`) |

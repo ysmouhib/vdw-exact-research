@@ -33,7 +33,7 @@ Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptos
 - [`src/cleanroom_unsat_audit.py`](src/cleanroom_unsat_audit.py): Triple-solver (`cadical195` + `glucose42` + `cms511`) clean-room UNSAT refutation audit and `S_17(52)` enumeration cross-check.
 - [`src/generate_lean_proofs.py`](src/generate_lean_proofs.py) & [`src/generate_cycle5_lean.py`](src/generate_cycle5_lean.py): Generate [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean) and Section 5 of [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean).
 - [`certificates/manifest.json`](certificates/manifest.json) & [`verify_all.py`](verify_all.py): SHA-256 index and standalone Python stdlib-only verifier for all 40 certificates.
-- [`offdiag_w29_w31/`](offdiag_w29_w31): Standalone exact certificates (`CERT_01_vdw_offdiag_exact.json`), SAT verifier (`verify_cert01_w29_w31.py`), and pure-kernel Lean 4 formalization (`UpperBoundsFormal.lean`) closing `w(29; 2^27, 3, 3) = 66`, `w(30; 2^28, 3, 3) = 69`, and `w(31; 2^29, 3, 3) = 70` (`r_3(66) = r_3(69) = r_3(70) = 20`, extending OEIS `A217005`).
+- [`offdiag_w29_w31/`](offdiag_w29_w31): Standalone exact certificates (`CERT_01_vdw_offdiag_exact.json`, `CERT_08_vdw_and_gallai_exact_v2.json`), SAT verifiers (`verify_cert01_w29_w31.py`, `verify_cert08_w32_w39_and_g3_025.py`), and pure-kernel Lean 4 formalization (`UpperBoundsFormal.lean`) closing `w(29)=66, w(30)=69, w(31)=70, w(32)=71, w(33)=73, w(39)=82` (`r_3(66..70)=20, r_3(71..73)=21, r_3(74..81)=22, r_3(82)=23`, extending OEIS `A217005`) and exact `G_3({0,2,5}) = 77`.
 
 ## Quick Verification Commands
 
@@ -41,8 +41,9 @@ Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptos
 # 1. Verify all 40 JSON certificates (Python stdlib-only, refreshes certificates/manifest.json)
 python verify_all.py
 
-# 2. Verify w(29..31; 2^(r-2), 3, 3) = 66, 69, 70 and r_3(66)=r_3(69)=r_3(70)=20
+# 2. Verify w(29..31), w(32), w(33), w(39), r_3(71..82) & G_3({0,2,5}) = 77
 python offdiag_w29_w31/verify_cert01_w29_w31.py
+python -u offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py
 
 # 3. Verify all Lean 4 formal proofs & kernel certificate checks (Lean 4.35.0, zero sorry/axioms)
 cd lean; lake build VdwCerts
@@ -63,14 +64,14 @@ python src/rado_and_cyclic_frontiers.py
 | $W_c(3,3)$ & $W_c(5,2)$ Cyclic VdW | Burkert–Johnson cyclic | **Exact `25` and `177`** + complete `P(2,5)` primes | `Wc_3_3_gt_24`, `Wc_5_2_gt_176`, `prime_coprime_inj_iff_strict` |
 | $\kappa_{\mathrm{sum}}(3,3)$ & Gap Cores | Karki (2024) listed `12` | **Exact `11`** + $d_{\min}(3,3)=12$, $d_{\min}(2,4)=9$ (`174` quads) | [`ksum33_K11_period12.json`](certificates/ksum33_K11_period12.json), `W_2_4_sparse_diff_le_35` |
 | $W(2,4), W(4,3), W(3,4), W(2,5)$ Splicing | Isolated exact witnesses | **Exact `W(2,4)=35`** + 4-way multiples splice | `W_2_4_gt_34_spliced` .. `W_2_5_gt_177_spliced`, `W_2_4_le_35` |
-| $w(22..31; 2^t, 3, 3)$ (OEIS `A217005` ext.) | $w(21)=52$ | **Exact `54, 57, 58, 59, 62, 63, 64, 66, 69, 70`** ($r_3(69)=r_3(70)=20$) | [`CERT_01_vdw_offdiag_exact.json`](offdiag_w29_w31/CERT_01_vdw_offdiag_exact.json), `S20_67_no_disjoint_pair`, `w30_w31_witness_valid` |
+| $w(22..33, 39; 2^t, 3, 3)$ (OEIS `A217005` ext.) | $w(21)=52$ | **Exact `54, 57, 58, 59, 62, 63, 64, 66, 69, 70, 71, 73, 82`** ($r_3(69..70)=20, r_3(71..73)=21, r_3(82)=23$) | [`CERT_01`](offdiag_w29_w31/CERT_01_vdw_offdiag_exact.json), [`CERT_08`](offdiag_w29_w31/CERT_08_vdw_and_gallai_exact_v2.json), `S20_67_no_disjoint_pair`, [`UpperBoundsFormal.lean`](offdiag_w29_w31/UpperBoundsFormal.lean) |
 | $w(10;2^7,3^3), w(11;2^8,3^3)$ | $w(9;2^6,3^3)=52$ | **$\ge 56, \ge 57$** | `w10_2x7_333_gt_55`, `w11_2x8_333_gt_56` |
 | $w(9;2^7,4,4), w(10;2^8,4,4)$ | $w(8;2^6,4,4)=67$ | **$\ge 68, \ge 69$** | `w9_2x7_44_gt_67`, `w10_2x8_44_gt_68` |
 | $\kappa_{\mathrm{sum}}(3,4), (4,3), (5,2), (6,2)$ | Missing / `[36,43]`, `[138,225]` | **Exact `36, 96, 43, 225`** | `ksum_3_4_ge_36` .. `ksum_6_2_ge_225` |
 | $W(8,4), W(9,4), W(10,4), W(11,4), W(12,4)$ | $>9940, 11128, 28147$, — | **$> 11867, 29515, 48894, 107562, 110807$** | `W_8_4_gt_11866_via_blowup` .. `W_12_4_N110807.json` |
 | $G_3(\{0,1,7\}), G_3(\{0,2,7\}), G_4(\{0,1,3\})$ | $\ge 87, 87, 94$ | **$\ge 97, \ge 101, \ge 97$** | `G3_017_gt_96`, `G3_027_gt_100`, `G4_013_gt_96` |
 | $R_3(z+6x=7y), R_3(z+7x=8y), R_3(z+8x=9y)$ | — | **Exact `69`**, **$\ge 97$**, **$\ge 90$** | 4-solver UNSAT (`R3 k=6, N=69`), `R3_k6_gt_68`, `R3_k7_gt_96`, `R3_k8_gt_89` |
-| $G_3(\{0,2,5\}) = 77$ UNSAT speed | `320.9s` / `389.6s` | **`25.396s`** (`C2`, `glucose42`) | [`results/ablation_benchmark.json`](results/ablation_benchmark.json) |
+| $G_3(\{0,2,5\}) = 77$ exact + UNSAT speed | `320.9s` / `389.6s` | **`G_3({0,2,5}) = 77` exact** (`25.396s` `C2`, `glucose42` + CaDiCaL) | [`verify_cert08_w32_w39_and_g3_025.py`](offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py), [`results/ablation_benchmark.json`](results/ablation_benchmark.json) |
 
 ---
 

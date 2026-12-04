@@ -8,8 +8,8 @@ authors:
     affiliation: "Independent Researcher"
     email: "ysmouhib@gmail.com"
 repository-code: "https://github.com/ysmouhib/vdw-exact-research"
-version: "1.0.1"
-date-released: "2026-12-01"
+version: "1.1.0"
+date-released: "2026-12-04"
 license: MIT
 keywords:
   - van der Waerden numbers
@@ -21,6 +21,7 @@ keywords:
   - formal verification
 abstract: >-
   Reproducible SAT/UNSAT verification engines, 40 SHA-256-indexed avoidance certificates,
-  exact off-diagonal van der Waerden numbers w(22..31; 2^(r-2), 3, 3) = 54..70,
-  universal infinite 2-color Rado closed-form theorems, restricted-gap ceilings, and
-  zero-sorry Lean 4.35.0 formalizations (VdwCerts and UpperBoundsFormal).
+  exact off-diagonal van der Waerden numbers w(22..31; 2^(r-2), 3, 3) = 54..70 plus
+  w(32)=71, w(33)=73, w(39)=82, Szemeredi values r_3(71..73)=21, r_3(74..81)=22, r_3(82)=23,
+  exact Gallai benchmark G_3({0,2,5}) = 77, universal infinite 2-color Rado closed-form theorems,
+  restricted-gap ceilings, and zero-sorry Lean 4.35.0 formalizations (VdwCerts and UpperBoundsFormal).
