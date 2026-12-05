@@ -1,0 +1,16 @@
+{
+  "kind": "gallai-or-rado-homothet-coloring",
+  "name": "G3({0,1,6})",
+  "shapes": [
+    [
+      0,
+      1,
+      6
+    ]
+  ],
+  "r": 3,
+  "N": 81,
+  "coloring": "212110212020000121121122100201022210001222210011021001220102102102102021200010211",
+  "sha256": "464d5443a2c5b31ed3539b31945a1687ed44fec218610525261efff9d98ab073",
+  "method": "cdcl_avoidance_witness"
+}

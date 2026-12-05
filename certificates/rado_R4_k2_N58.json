@@ -1,0 +1,21 @@
+{
+  "kind": "gallai-or-rado-homothet-coloring",
+  "name": "R4(z+2x=3y)",
+  "shapes": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3
+    ]
+  ],
+  "r": 4,
+  "N": 58,
+  "coloring": "0102113330231220003132111022233203300021110313222001312333",
+  "sha256": "3bdbe9a067e29e372d478351ac904c5bd87aae8c3d76f4ca34660665e77c65c4",
+  "method": "cdcl_avoidance_witness"
+}

@@ -1,5 +1,5 @@
 {
-  "certificate_count": 40,
+  "certificate_count": 43,
   "all_zero_violations": true,
   "certificates": [
     {
@@ -30,12 +30,30 @@
       "bad": 0
     },
     {
+      "file": "frontier_G3_0_1_6_N81.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "G3({0,1,6}) > 81",
+      "r": 3,
+      "N_or_period": 81,
+      "sha256": "464d5443a2c5b31ed3539b31945a1687ed44fec218610525261efff9d98ab073",
+      "bad": 0
+    },
+    {
       "file": "frontier_G3_0_1_7_N96.json",
       "kind": "gallai-or-rado-homothet-coloring",
       "claim": "G3({0,1,7}) > 96",
       "r": 3,
       "N_or_period": 96,
       "sha256": "7818ec17d662c7164e70915f4d0ce21f16ef8726d010f1a4222c0ed2fe89fe5c",
+      "bad": 0
+    },
+    {
+      "file": "frontier_G3_0_1_7_N97.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "G3({0,1,7}) > 97",
+      "r": 3,
+      "N_or_period": 97,
+      "sha256": "800bb3983ad58393ce73b3317c934be5d0aa413fc4eb9a5d82657977b55d5a91",
       "bad": 0
     },
     {
@@ -315,6 +333,15 @@
       "r": 3,
       "N_or_period": 89,
       "sha256": "e454d0535ac72c27fb333360984b2cdaf16e6e48fde7ce73e191b2916b34749a",
+      "bad": 0
+    },
+    {
+      "file": "rado_R4_k2_N58.json",
+      "kind": "gallai-or-rado-homothet-coloring",
+      "claim": "R4(z+2x=3y) > 58",
+      "r": 4,
+      "N_or_period": 58,
+      "sha256": "3bdbe9a067e29e372d478351ac904c5bd87aae8c3d76f4ca34660665e77c65c4",
       "bad": 0
     },
     {

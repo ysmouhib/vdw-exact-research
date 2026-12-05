@@ -2,10 +2,10 @@
 
 [![CI](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml/badge.svg)](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
-[![Certificates](https://img.shields.io/badge/certificates-40%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
+[![Certificates](https://img.shields.io/badge/certificates-43%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **40 SHA-256-indexed avoidance certificates**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formal kernel proofs**.
+Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **43 SHA-256-indexed avoidance certificates**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formal kernel proofs**.
 
 ## Documents & Formal Proofs
 
@@ -32,13 +32,13 @@ Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptos
 - [`src/gallai_rado_sls_and_sat.py`](src/gallai_rado_sls_and_sat.py) & [`src/rado_and_cyclic_frontiers.py`](src/rado_and_cyclic_frontiers.py): Breakout tabu SLS, universal $R_2$ law (`k=1..50` / triple-solver UNSAT `k=1..24`), 4-solver `R_3(z+6x=7y)=69`, `R_3(z+8x=9y)>=90`, prime cyclic classification $\mathcal{P}(r,k)$, and $W_c(3,4)$ coset attack.
 - [`src/cleanroom_unsat_audit.py`](src/cleanroom_unsat_audit.py): Triple-solver (`cadical195` + `glucose42` + `cms511`) clean-room UNSAT refutation audit and `S_17(52)` enumeration cross-check.
 - [`src/generate_lean_proofs.py`](src/generate_lean_proofs.py) & [`src/generate_cycle5_lean.py`](src/generate_cycle5_lean.py): Generate [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean) and Section 5 of [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean).
-- [`certificates/manifest.json`](certificates/manifest.json) & [`verify_all.py`](verify_all.py): SHA-256 index and standalone Python stdlib-only verifier for all 40 certificates.
+- [`certificates/manifest.json`](certificates/manifest.json) & [`verify_all.py`](verify_all.py): SHA-256 index and standalone Python stdlib-only verifier for all 43 certificates.
 - [`offdiag_w29_w31/`](offdiag_w29_w31): Standalone exact certificates (`CERT_01_vdw_offdiag_exact.json`, `CERT_08_vdw_and_gallai_exact_v2.json`), SAT verifiers (`verify_cert01_w29_w31.py`, `verify_cert08_w32_w39_and_g3_025.py`), and pure-kernel Lean 4 formalization (`UpperBoundsFormal.lean`) closing `w(29)=66, w(30)=69, w(31)=70, w(32)=71, w(33)=73, w(39)=82` (`r_3(66..70)=20, r_3(71..73)=21, r_3(74..81)=22, r_3(82)=23`, extending OEIS `A217005`) and exact `G_3({0,2,5}) = 77`.
 
 ## Quick Verification Commands
 
 ```powershell
-# 1. Verify all 40 JSON certificates (Python stdlib-only, refreshes certificates/manifest.json)
+# 1. Verify all 43 JSON certificates (Python stdlib-only, refreshes certificates/manifest.json)
 python verify_all.py
 
 # 2. Verify w(29..31), w(32), w(33), w(39), r_3(71..82) & G_3({0,2,5}) = 77
@@ -69,8 +69,8 @@ python src/rado_and_cyclic_frontiers.py
 | $w(9;2^7,4,4), w(10;2^8,4,4)$ | $w(8;2^6,4,4)=67$ | **$\ge 68, \ge 69$** | `w9_2x7_44_gt_67`, `w10_2x8_44_gt_68` |
 | $\kappa_{\mathrm{sum}}(3,4), (4,3), (5,2), (6,2)$ | Missing / `[36,43]`, `[138,225]` | **Exact `36, 96, 43, 225`** | `ksum_3_4_ge_36` .. `ksum_6_2_ge_225` |
 | $W(8,4), W(9,4), W(10,4), W(11,4), W(12,4)$ | $>9940, 11128, 28147$, — | **$> 11867, 29515, 48894, 107562, 110807$** | `W_8_4_gt_11866_via_blowup` .. `W_12_4_N110807.json` |
-| $G_3(\{0,1,7\}), G_3(\{0,2,7\}), G_4(\{0,1,3\})$ | $\ge 87, 87, 94$ | **$\ge 97, \ge 101, \ge 97$** | `G3_017_gt_96`, `G3_027_gt_100`, `G4_013_gt_96` |
-| $R_3(z+6x=7y), R_3(z+7x=8y), R_3(z+8x=9y)$ | — | **Exact `69`**, **$\ge 97$**, **$\ge 90$** | 4-solver UNSAT (`R3 k=6, N=69`), `R3_k6_gt_68`, `R3_k7_gt_96`, `R3_k8_gt_89` |
+| $G_3(\{0,1,6\}), G_3(\{0,1,7\}), G_3(\{0,2,7\}), G_4(\{0,1,3\})$ | $\ge -, 87, 87, 94$ | **$\ge 82, \ge 98, \ge 101, \ge 97$** | [`frontier_G3_0_1_6_N81.json`](certificates/frontier_G3_0_1_6_N81.json), [`frontier_G3_0_1_7_N97.json`](certificates/frontier_G3_0_1_7_N97.json), `G3_027_gt_100`, `G4_013_gt_96` |
+| $R_3(z+6x=7y), R_3(z+7x=8y), R_3(z+8x=9y), R_4(z+2x=3y)$ | — | **Exact `69`**, **$\ge 97$**, **$\ge 90$**, **$\ge 59$** | 4-solver UNSAT (`R3 k=6, N=69`), `R3_k6_gt_68`, `R3_k7_gt_96`, `R3_k8_gt_89`, [`rado_R4_k2_N58.json`](certificates/rado_R4_k2_N58.json) |
 | $G_3(\{0,2,5\}) = 77$ exact + UNSAT speed | `320.9s` / `389.6s` | **`G_3({0,2,5}) = 77` exact** (`25.396s` `C2`, `glucose42` + CaDiCaL) | [`verify_cert08_w32_w39_and_g3_025.py`](offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py), [`results/ablation_benchmark.json`](results/ablation_benchmark.json) |
 
 ---
