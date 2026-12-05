@@ -3,6 +3,7 @@
 [![CI](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml/badge.svg)](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
 [![Certificates](https://img.shields.io/badge/certificates-43%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861906.svg)](https://doi.org/10.5281/zenodo.24861906)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **43 SHA-256-indexed avoidance certificates**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formal kernel proofs**.
@@ -77,4 +78,4 @@ python src/rado_and_cyclic_frontiers.py
 
 ## Citation & License
 
-Released under the [MIT License](LICENSE). Machine-readable citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+Released under the [MIT License](LICENSE). Machine-readable citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Permanent Zenodo Concept DOI: [`10.5281/zenodo.24861906`](https://doi.org/10.5281/zenodo.24861906) (`v1.2.0`: [`10.5281/zenodo.24861907`](https://doi.org/10.5281/zenodo.24861907)).

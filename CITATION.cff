@@ -8,6 +8,7 @@ authors:
     affiliation: "Independent Researcher"
     email: "ysmouhib@gmail.com"
 repository-code: "https://github.com/ysmouhib/vdw-exact-research"
+doi: "10.5281/zenodo.24861906"
 version: "1.2.0"
 date-released: "2026-12-05"
 license: MIT
