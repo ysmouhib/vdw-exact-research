@@ -171,11 +171,17 @@ def main() -> int:
             assert len(col) == data["N"]
             hit = bitset_find_ap(col, data["r"], data["k"])
             assert hit is None, f"{path.name}: monochromatic AP {hit}!"
-            print(f"[OK] {path.name}: W({data['r']},{data['k']}) > {len(col)} (bad=0)")
+            if data.get("palindromic"):
+                assert col == col[::-1], f"{path.name}: not palindromic!"
+                print(f"[OK] {path.name}: pdw({data['r']},{data['k']}) > {len(col)} (bad=0, pal)")
+                claim = f"pdw_odd({data['r']},{data['k']}) > {len(col)}"
+            else:
+                print(f"[OK] {path.name}: W({data['r']},{data['k']}) > {len(col)} (bad=0)")
+                claim = f"W({data['r']},{data['k']}) > {len(col)}"
             manifest_entries.append({
                 "file": path.name,
                 "kind": data["kind"],
-                "claim": f"W({data['r']},{data['k']}) > {len(col)}",
+                "claim": claim,
                 "r": data["r"],
                 "N_or_period": len(col),
                 "sha256": sha,

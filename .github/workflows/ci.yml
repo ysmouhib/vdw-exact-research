@@ -75,8 +75,10 @@ jobs:
                   assert node.module and node.module.split(".")[0] in allowed, f"Forbidden import {node.module}"
           print("Hygiene, Lean token lint, and stdlib AST checks passed.")
           EOF
-      - name: Run pure-stdlib 43-certificate verifier
-        run: python verify_all.py
+      - name: Run pure-stdlib 45-certificate & DRUP verifiers
+        run: |
+          python verify_all.py
+          python -u src/verify_wc34_and_pdw53_drup.py
 
   lean-and-sat-verify:
     name: Stage 2 - Lean 4.35.0 Build & SAT w(29..39) / G_3({0,2,5}) Audit

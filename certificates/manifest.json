@@ -1,5 +1,5 @@
 {
-  "certificate_count": 43,
+  "certificate_count": 45,
   "all_zero_violations": true,
   "certificates": [
     {
@@ -237,6 +237,15 @@
       "bad": 0
     },
     {
+      "file": "pdw_5_3_odd_N65.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "pdw_odd(5,3) > 65",
+      "r": 5,
+      "N_or_period": 65,
+      "sha256": "0617e8013c9126b30b0d21d29a38c8c843b8e2c742ce4abd4c8dae2988295fda",
+      "bad": 0
+    },
+    {
       "file": "rado_R2_k10_N44.json",
       "kind": "gallai-or-rado-homothet-coloring",
       "claim": "R2(z+10x=11y) > 44",
@@ -369,6 +378,15 @@
       "r": 12,
       "N_or_period": 110807,
       "sha256": "426f486b899227399c1822e7ac7cabdd2048f268b4b52950d3367d5f670a4091",
+      "bad": 0
+    },
+    {
+      "file": "W_5_5_N98741.json",
+      "kind": "van-der-Waerden-coloring",
+      "claim": "W(5,5) > 98741",
+      "r": 5,
+      "N_or_period": 98741,
+      "sha256": "1d886e2ad832e22dbc670759d41aa727a7df786e78a85f18ae6d7f02c166605a",
       "bad": 0
     },
     {

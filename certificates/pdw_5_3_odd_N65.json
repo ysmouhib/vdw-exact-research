@@ -1,0 +1,10 @@
+{
+  "kind": "van-der-Waerden-coloring",
+  "r": 5,
+  "k": 3,
+  "N": 65,
+  "palindromic": true,
+  "coloring": "32232003131003212112023131003210401230013132021121230013130023223",
+  "source": "Exact odd palindromic threshold witness proving pdw_odd(5,3) = 67 (drup/pdw_5_3_odd_N67.drup.xz + odd center-window parity monotonicity)",
+  "sha256_coloring": "0617e8013c9126b30b0d21d29a38c8c843b8e2c742ce4abd4c8dae2988295fda"
+}
