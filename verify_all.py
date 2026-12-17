@@ -123,7 +123,7 @@ def main() -> int:
     update_manifest = "--update-manifest" in args
 
     t0 = time.perf_counter()
-    files = sorted(p for p in CERTS_DIR.glob("*.json") if p.name != "manifest.json")
+    files = sorted((p for p in CERTS_DIR.glob("*.json") if p.name != "manifest.json"), key=lambda p: (p.name.lower(), p.name))
     if not files:
         print("No certificates found in certificates/")
         return 1
