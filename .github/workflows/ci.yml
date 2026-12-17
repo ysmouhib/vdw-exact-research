@@ -95,10 +95,11 @@ jobs:
         run: |
           curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
           echo "$HOME/.elan/bin" >> $GITHUB_PATH
-      - name: Build Lean 4 VdwCerts & UpperBoundsFormal
+      - name: Build Lean 4 VdwCerts, UpperBoundsFormal & Run Axiom Audit
         run: |
           cd lean && lake build VdwCerts && cd ..
           lean offdiag_w29_w31/UpperBoundsFormal.lean
+          python src/audit_lean_axioms.py --skip-build
       - name: Run SAT verifier for w(29..31)
         run: python offdiag_w29_w31/verify_cert01_w29_w31.py
       - name: Run parallel SAT verifier for w(32), w(33), w(39), r_3(71..82) & G_3({0,2,5})=77

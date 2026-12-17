@@ -116,6 +116,12 @@ def verify_homothet_coloring(shapes: list[list[int]], r: int, col: list[int]) ->
 
 
 def main() -> int:
+    args = sys.argv[1:]
+    if any(a != "--update-manifest" for a in args):
+        print(f"Usage: {Path(sys.argv[0]).name} [--update-manifest]", file=sys.stderr)
+        return 2
+    update_manifest = "--update-manifest" in args
+
     t0 = time.perf_counter()
     files = sorted(p for p in CERTS_DIR.glob("*.json") if p.name != "manifest.json")
     if not files:
@@ -235,9 +241,18 @@ def main() -> int:
         "all_zero_violations": True,
         "certificates": manifest_entries,
     }
-    manifest_path.write_bytes((json.dumps(manifest_payload, indent=2) + "\n").encode("utf-8"))
+    if update_manifest:
+        manifest_path.write_bytes((json.dumps(manifest_payload, indent=2) + "\n").encode("utf-8"))
+        print(f"Manifest updated at {manifest_path}")
+    else:
+        assert manifest_path.is_file(), f"Missing manifest file: {manifest_path} (run with --update-manifest to generate)"
+        committed = json.loads(manifest_path.read_text(encoding="utf-8"))
+        assert committed == manifest_payload, (
+            f"Manifest mismatch against {manifest_path}! "
+            "Run with --update-manifest only after auditing changed certificates."
+        )
+        print(f"Manifest verified against {manifest_path} (exact match).")
     print(f"\nALL {verified} CERTIFICATES VERIFIED (zero violations) in {time.perf_counter()-t0:.2f}s.")
-    print(f"Manifest written to {manifest_path}")
     return 0
 
 

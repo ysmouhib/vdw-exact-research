@@ -1,25 +1,34 @@
 # Van der Waerden Bounds, Exact UNSAT Research & Lean 4 Formal Proofs
 
 [![CI](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml)
-[![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
+[![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%280%20sorry%29-blue.svg)](lean/lean-toolchain)
 [![Certificates](https://img.shields.io/badge/certificates-45%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24861906-007ec6.svg)](https://doi.org/10.5281/zenodo.24861906)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **45 SHA-256-indexed avoidance certificates + standalone 2WL DRUP proofs**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formal kernel proofs**.
+Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **45 SHA-256-indexed avoidance certificates + standalone 2WL DRUP proofs**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formalizations** (pure-kernel theory & reduction modules plus `native_decide`-checked finite certificates).
 
-## Documents & Formal Proofs
+> **Notation:** Classical diagonal van der Waerden numbers are written colours-first $W(r, k)$ ($r$ colours, progression length $k$, matching `arXiv:2611.22205`; e.g., $W(5, 5) > 98{,}741$). Cyclic thresholds $W_c(k, r)$ (e.g., $W_c(3, 4) = 75$ for 3-APs in 4 colours) and off-diagonal numbers $w(k_1, \dots, k_r)$ list progression lengths $k_i$ per colour (in contrast to length-first $W(t; r)$ in The Hales–Jewett Explorer).
+
+## Verification Tiers & Lean 4 Formalization
+
+Every result in this repository sits in one of four explicit verification tiers audited continuously in [`.github/workflows/ci.yml`](.github/workflows/ci.yml):
+
+1. **Tier 1 — Pure Lean 4.35.0 Kernel (`0 sorry`, `0 native_decide`, zero `Lean.ofReduceBool`):**
+   - [`lean/VdwCerts/Basic.lean`](lean/VdwCerts/Basic.lean): General **Fractional Hypergraph Blow-Up Theorem**, **Restricted-Gap Upper-Bound Theorem**, **Off-Diagonal Pigeonhole Theorem**, sound 2-colour backtracking solver (`dfs2Unsat_refutes`), and all verifier soundness theorems (`74` kernel `.thmInfo` decls).
+   - [`offdiag_w29_w31/UpperBoundsFormal.lean`](offdiag_w29_w31/UpperBoundsFormal.lean): Pure-kernel formalization of the pair-correlation dichotomy, Gallai pullback `G_r({0,p,q}) <= q*HJ_sym(3,r)+1`, `Delta_2^(3)` corner-parity obstruction (`decide`), and `decide` checks for `(A0_65, A1_65)`, `(A0_68, A1_68)`, and `g3_025_w76` (`G_3({0,2,5}) >= 77`).
+   - Plus `217` pure-kernel structural/soundness `.thmInfo` declarations across the five modules below (including `strict_cyclic_unroll_linear`, `no_cyclic_blowup_above_ceiling`, universal `R2_distinct_le_4k_plus_5` / `R2_distinct_nondiv4_exact`, `checkMixedVdwUnsat_sound`, `affine_aut_preserves_inj_cyclic`, and `prime_k_proper_subset_avoids_ap`).
+2. **Tier 2 — Lean 4 `native_decide` Computational & LRAT Checks (`128` call sites / `109` theorem declarations, `0 sorry`):** Finite combinatorial evaluations and embedded LRAT-RUP UNSAT replays compiled via Lean's reducer (`_native.native_decide.ax_*`), audited dynamically by [`src/audit_lean_axioms.py`](src/audit_lean_axioms.py):
+   - [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean) (`42` `native_decide`): Certificates `1..26`, $S_{17}(54)$/$S_{18}(57)$/$S_{19}(62)$ non-disjointness, exact $W(2,3)=9$, sparse 9-pt 2-forcing, $R_2(z+kx=(k+1)y) = 29, 33, 35$, and $W(8..11, 4)$ blow-up witnesses.
+   - [`lean/VdwCerts/ExactSmallVdw.lean`](lean/VdwCerts/ExactSmallVdw.lean) (`39` `native_decide` + pure-kernel LRAT soundness `checkMixedVdwUnsat_sound`): Machine-checked `IsExactMixedVdw` theorems via embedded LRAT-RUP replay for `17` small classical & off-diagonal numbers ($W(2,3)=9$, $W(3,3)=27$, $W(2,4)=35$, $W(3,4..8)=18,22,32,46,58$, $W(4,5)=55$, $w(2,3,3..6)=14,21,32,40$, $w(2,4,4)=40$, $w(2,2,3,3..4)=17,25$, $w(2,2,2,3,3)=20$), `pdw_5_3_odd_gt_65`, `pdw_5_3_even_gt_100`, and `W_2_7_gt_3703_spliced`.
+   - [`lean/VdwCerts/ClassicBehavior.lean`](lean/VdwCerts/ClassicBehavior.lean) (`22` `native_decide`), [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean) (`17` `native_decide`), and [`lean/VdwCerts/ClassicDiagonal.lean`](lean/VdwCerts/ClassicDiagonal.lean) (`8` `native_decide`): Finite checks for $W_c(3,2)=9$, $W_c(4,2)=34$, $W(2,4)=35$, $\kappa_{\mathrm{sum}}(3,3)\ge 11$, `w(28..30)`, `S20_67_no_disjoint_pair`, `R2_k4_le_19`, `W_2_4_sparse_diff_le_35`, `W_5_3_gt_170` (`m=85` no-splice), `W_4_4_gt_1048_spliced`, `W_5_4_gt_2254_spliced`, and `W_3_5_gt_2173_spliced`.
+3. **Tier 3 — Pure-Stdlib Python Witness & Standalone 2WL DRUP Verifiers:** [`verify_all.py`](verify_all.py) checks all `45` SHA-256 witnesses and asserts exact parity with [`certificates/manifest.json`](certificates/manifest.json); [`src/verify_wc34_and_pdw53_drup.py`](src/verify_wc34_and_pdw53_drup.py) replays standalone compressed 2WL DRUP UNSAT traces for `W_c(3, 4) = 75` and `pdw_odd(5, 3) = 67`. (Note: independent split `.drup` traces also back `w(19)=50`, `w(30)=69`, `w(31)=70`, and `w(29) ≤ 68` in [`ramsey-vdw-upper-bounds`](https://github.com/ysmouhib/ramsey-vdw-upper-bounds).)
+4. **Tier 4 — Reproducible SAT Refutations (`CaDiCaL` / `Glucose`):** [`offdiag_w29_w31/verify_cert01_w29_w31.py`](offdiag_w29_w31/verify_cert01_w29_w31.py) and [`verify_cert08_w32_w39_and_g3_025.py`](offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py) re-solve the `CaDiCaL`/`Glucose` SAT/UNSAT barriers in CI for exact `w(29)=66, w(30)=69, w(31)=70, w(32)=71, w(33)=73, w(39)=82`, `G_3({0,2,5})=77`, and multi-solver `R_3(z+6x=7y)=69` (without storing raw DRUP files for those runs).
+
+## Technical Documentation
 
 - **Short Breakthroughs & Core Methods Report:** [`docs/BREAKTHROUGHS_AND_METHODS_SUMMARY.md`](docs/BREAKTHROUGHS_AND_METHODS_SUMMARY.md)
 - **Complete Technical Research Monograph:** [`docs/COMPLETE_RESEARCH_MONOGRAPH.md`](docs/COMPLETE_RESEARCH_MONOGRAPH.md)
-- **Lean 4 Formal Verification Library:**
-  - [`lean/lakefile.lean`](lean/lakefile.lean), [`lean/lean-toolchain`](lean/lean-toolchain), [`lean/VdwCerts.lean`](lean/VdwCerts.lean)
-  - [`lean/VdwCerts/Basic.lean`](lean/VdwCerts/Basic.lean): General **Fractional Hypergraph Blow-Up Theorem**, **Restricted-Gap Upper-Bound Theorem**, **Off-Diagonal Pigeonhole Theorem**, sound 2-color backtracking UNSAT solver (`dfs2Unsat_refutes`), and all verifier soundness theorems.
-  - [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean): Kernel-verified (`by native_decide`) proofs covering all 26 base certificates, $S_{17}(54)$/$S_{18}(57)$/$S_{19}(62)$ non-disjointness, exact $W(2,3)=9$, sparse 9-point 2-forcing, exact $R_2(z+kx=(k+1)y) = 29, 33, 35$, and constructive $W(8..11, 4)$ blow-up witnesses.
-  - [`lean/VdwCerts/ClassicBehavior.lean`](lean/VdwCerts/ClassicBehavior.lean): Classical $W(r, k)$ structural theorems (`strict_cyclic_unroll_linear`, `strict_cyclic_lift_injective_cyclic`, `checkSplicedUnroll_sound`, `no_cyclic_blowup_above_ceiling`, `vdw_szemeredi_partition_bound`, `dfs2Unsat4Fix0_refutes`) plus kernel proofs of $W_c(3,2)=9$, $W_c(4,2)=34$, exact $W(2,4)=35$, $\kappa_{\mathrm{sum}}(3,3)\ge 11$, and spliced classical thresholds up to $W(3,4)>292$ and $W(2,5)>177$.
-  - [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean): Universal infinite Rado closed-form theorems (`R2_distinct_le_4k_plus_5` for all $k \ge 1$, `rado2_odd_gt_4k_plus_4`, `rado2_mod4_12_gt_4k_plus_4`, exact `R2_distinct_nondiv4_exact` for all $4 \nmid k$, 5-block `rado2_even_gt_4k_plus_2`), prime-modulus cyclic equivalence (`prime_coprime_inj_iff_strict`), subgroup-coset inheritance (`coset_embedding_preserves_inj_cyclic`), plus kernel proofs for `w(28..30)`, `S20_67_no_disjoint_pair`, `R2` ($k=4, 9..12$), `R3` ($k=8$), 25-edge MUS `R2_k4_le_19`, and exact sparse-difference `W_2_4_sparse_diff_le_35` ($D^*=[1..8,11]$, `174` quads).
-  - [`lean/VdwCerts/ExactSmallVdw.lean`](lean/VdwCerts/ExactSmallVdw.lean): Pure-kernel LRAT-RUP UNSAT verifier (`checkMixedVdwUnsat_sound`, `symMode` in `0..3`), machine-checked `IsExactMixedVdw` theorems for 17 small classical & mixed off-diagonal numbers ($W(2,3)=9$, $W(3,3)=27$, $W(2,4)=35$, $W(3,4..8)=18,22,32,46,58$, $W(4,5)=55$, $w(2,3,3..6)=14,21,32,40$, $w(2,4,4)=40$, $w(2,2,3,3..4)=17,25$, $w(2,2,2,3,3)=20$), odd/even palindromic midpoint theorems (`pdw_odd_k3_midpoint_isolation`, `pdw_5_3_odd_gt_65`, `pdw_5_3_even_gt_100`), and `W_2_7_gt_3703_spliced`.
-  - [`lean/VdwCerts/ClassicDiagonal.lean`](lean/VdwCerts/ClassicDiagonal.lean): $\mathrm{Aff}(1, \mathbb{Z}_M)$ cyclic automorphism invariance (`affine_aut_preserves_inj_cyclic`), universal prime-$k$ proper-subset avoidance (`prime_k_proper_subset_avoids_ap`), $\mathbb{Z}_5$ $(7,5)$ support cover (`Z5_7_5_supports_valid`), functional Reverse-Xu lift (`strict_cyclic_blowup_fn_sound`), and diagonal CRT zipper / splice certificates (`W_5_3_gt_170` + `W_5_3_m85_no_splice`, `W_4_4_gt_1048_spliced`, `W_5_4_gt_2254_spliced`, `W_3_5_gt_2173_spliced`).
 
 ## Repository Source & Certificates Structure
 
@@ -50,9 +59,10 @@ python -u src/verify_wc34_and_pdw53_drup.py
 python offdiag_w29_w31/verify_cert01_w29_w31.py
 python -u offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py
 
-# 3. Verify all Lean 4 formal proofs & kernel certificate checks (Lean 4.35.0, zero sorry/axioms)
-cd lean; lake build VdwCerts
+# 3. Verify all Lean 4 formal proofs & run Lean.collectAxioms audit (Lean 4.35.0, 0 sorry)
+cd lean; lake build VdwCerts; cd ..
 lean offdiag_w29_w31/UpperBoundsFormal.lean
+python src/audit_lean_axioms.py --skip-build
 
 # 4. Classical VdW behavior, essential difference cores, and Cycle 5 frontiers
 python src/classic_vdw_anatomy.py
