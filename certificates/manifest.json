@@ -1,7 +1,25 @@
 {
-  "certificate_count": 45,
+  "certificate_count": 47,
   "all_zero_violations": true,
   "certificates": [
+    {
+      "file": "CERT_G2_0134_BRACKET_BREAK.json",
+      "kind": "gallai-bracket-collapse-break-drup",
+      "claim": "G_2({0,1,3,4}) = 41 < G_2^[8]({0,1,3,4}) = 53",
+      "r": 2,
+      "N_or_period": 53,
+      "sha256": "e477f142f852b6ec7819a02925ca0a04b134781644dc99a8c8ec7c580ad93ea9",
+      "bad": 0
+    },
+    {
+      "file": "CERT_R2_RADO_4K3.json",
+      "kind": "rado-4k3-2wl-drup",
+      "claim": "R_2^distinct(z+kx=(k+1)y) <= 4k+3 (k=4,8,12 2WL DRUP)",
+      "r": 2,
+      "N_or_period": 51,
+      "sha256": "49bc8f94642a351d56ca80320e465a381f4a235b33d2ea4e836e4643fa533195",
+      "bad": 0
+    },
     {
       "file": "cyclic_Wc_3_3_M24.json",
       "kind": "cyclic-van-der-Waerden-coloring",

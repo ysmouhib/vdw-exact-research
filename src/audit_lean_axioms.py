@@ -39,7 +39,7 @@ PURE_FORBIDDEN = [
     ("@[extern]", re.compile(r"@\[[^\]]*\bextern\b")),
     ("@[csimp]", re.compile(r"@\[[^\]]*\bcsimp\b")),
     ("unsafe", re.compile(r"\bunsafe\b")),
-    ("axiom", re.compile(r"(?m)^\s*(?:private\s+|protected\s+)?axiom\b")),
+    ("axiom", re.compile(r"(?m)^[ \t]*(?:private[ \t]+|protected[ \t]+)?axiom\b")),
 ]
 ND_ALLOWED_FORBIDDEN = [p for p in PURE_FORBIDDEN if p[0] != "native_decide"]
 

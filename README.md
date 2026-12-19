@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/vdw-exact-research/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%280%20sorry%29-blue.svg)](lean/lean-toolchain)
-[![Certificates](https://img.shields.io/badge/certificates-45%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
+[![Certificates](https://img.shields.io/badge/certificates-47%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24861906-007ec6.svg)](https://doi.org/10.5281/zenodo.24861906)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **45 SHA-256-indexed avoidance certificates + standalone 2WL DRUP proofs**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formalizations** (pure-kernel theory & reduction modules plus `native_decide`-checked finite certificates).
+Reproducible SAT/UNSAT engines (`python-sat` + CryptoMiniSat 5.11 via `pycryptosat==5.11.21`), classical $W(r, k)$ phase-transition, essential-difference & prime-cyclic anatomy, extremal set-packing decompositions, fractional hypergraph blow-ups, hybrid breakout tabu search, **47 SHA-256-indexed avoidance & DRUP certificates + standalone 2WL DRUP proofs**, clean-room triple-solver verification, an **infinite 2-color Rado closed-form law**, and **zero-`sorry` Lean 4.35.0 formalizations** (pure-kernel theory & reduction modules plus `native_decide`-checked finite certificates).
 
 > **Notation:** Classical diagonal van der Waerden numbers are written colours-first $W(r, k)$ ($r$ colours, progression length $k$, matching `arXiv:2611.22205`; e.g., $W(5, 5) > 98{,}741$). Cyclic thresholds $W_c(k, r)$ (e.g., $W_c(3, 4) = 75$ for 3-APs in 4 colours) and off-diagonal numbers $w(k_1, \dots, k_r)$ list progression lengths $k_i$ per colour (in contrast to length-first $W(t; r)$ in The Hales–Jewett Explorer).
 
@@ -22,7 +22,7 @@ Every result in this repository sits in one of four explicit verification tiers 
    - [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean) (`42` `native_decide`): Certificates `1..26`, $S_{17}(54)$/$S_{18}(57)$/$S_{19}(62)$ non-disjointness, exact $W(2,3)=9$, sparse 9-pt 2-forcing, $R_2(z+kx=(k+1)y) = 29, 33, 35$, and $W(8..11, 4)$ blow-up witnesses.
    - [`lean/VdwCerts/ExactSmallVdw.lean`](lean/VdwCerts/ExactSmallVdw.lean) (`39` `native_decide` + pure-kernel LRAT soundness `checkMixedVdwUnsat_sound`): Machine-checked `IsExactMixedVdw` theorems via embedded LRAT-RUP replay for `17` small classical & off-diagonal numbers ($W(2,3)=9$, $W(3,3)=27$, $W(2,4)=35$, $W(3,4..8)=18,22,32,46,58$, $W(4,5)=55$, $w(2,3,3..6)=14,21,32,40$, $w(2,4,4)=40$, $w(2,2,3,3..4)=17,25$, $w(2,2,2,3,3)=20$), `pdw_5_3_odd_gt_65`, `pdw_5_3_even_gt_100`, and `W_2_7_gt_3703_spliced`.
    - [`lean/VdwCerts/ClassicBehavior.lean`](lean/VdwCerts/ClassicBehavior.lean) (`22` `native_decide`), [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean) (`17` `native_decide`), and [`lean/VdwCerts/ClassicDiagonal.lean`](lean/VdwCerts/ClassicDiagonal.lean) (`8` `native_decide`): Finite checks for $W_c(3,2)=9$, $W_c(4,2)=34$, $W(2,4)=35$, $\kappa_{\mathrm{sum}}(3,3)\ge 11$, `w(28..30)`, `S20_67_no_disjoint_pair`, `R2_k4_le_19`, `W_2_4_sparse_diff_le_35`, `W_5_3_gt_170` (`m=85` no-splice), `W_4_4_gt_1048_spliced`, `W_5_4_gt_2254_spliced`, and `W_3_5_gt_2173_spliced`.
-3. **Tier 3 — Pure-Stdlib Python Witness & Standalone 2WL DRUP Verifiers:** [`verify_all.py`](verify_all.py) checks all `45` SHA-256 witnesses and asserts exact parity with [`certificates/manifest.json`](certificates/manifest.json); [`src/verify_wc34_and_pdw53_drup.py`](src/verify_wc34_and_pdw53_drup.py) replays standalone compressed 2WL DRUP UNSAT traces for `W_c(3, 4) = 75` and `pdw_odd(5, 3) = 67`. (Note: independent split `.drup` traces also back `w(19)=50`, `w(30)=69`, `w(31)=70`, and `w(29) ≤ 68` in [`ramsey-vdw-upper-bounds`](https://github.com/ysmouhib/ramsey-vdw-upper-bounds).)
+3. **Tier 3 — Pure-Stdlib Python Witness & Standalone 2WL DRUP Verifiers:** [`verify_all.py`](verify_all.py) checks all `47` SHA-256 certificates (including 2WL DRUP proofs for `G_2({0,1,3,4}) = 41 < G_2^[8]({0,1,3,4}) = 53` and `R_2^distinct(z+kx=(k+1)y) = 4k+3` at `k = 4, 8, 12`) and asserts exact parity with [`certificates/manifest.json`](certificates/manifest.json); [`src/verify_wc34_and_pdw53_drup.py`](src/verify_wc34_and_pdw53_drup.py) replays standalone compressed 2WL DRUP UNSAT traces for `W_c(3, 4) = 75` and `pdw_odd(5, 3) = 67`. (Note: independent split `.drup` traces also back `w(19)=50`, `w(30)=69`, `w(31)=70`, and `w(29) ≤ 68` in [`ramsey-vdw-upper-bounds`](https://github.com/ysmouhib/ramsey-vdw-upper-bounds).)
 4. **Tier 4 — Reproducible SAT Refutations (`CaDiCaL` / `Glucose`):** [`offdiag_w29_w31/verify_cert01_w29_w31.py`](offdiag_w29_w31/verify_cert01_w29_w31.py) and [`verify_cert08_w32_w39_and_g3_025.py`](offdiag_w29_w31/verify_cert08_w32_w39_and_g3_025.py) re-solve the `CaDiCaL`/`Glucose` SAT/UNSAT barriers in CI for exact `w(29)=66, w(30)=69, w(31)=70, w(32)=71, w(33)=73, w(39)=82`, `G_3({0,2,5})=77`, and multi-solver `R_3(z+6x=7y)=69` (without storing raw DRUP files for those runs).
 
 ## Technical Documentation
@@ -44,16 +44,17 @@ Every result in this repository sits in one of four explicit verification tiers 
 - [`src/gallai_rado_sls_and_sat.py`](src/gallai_rado_sls_and_sat.py) & [`src/rado_and_cyclic_frontiers.py`](src/rado_and_cyclic_frontiers.py): Breakout tabu SLS, universal $R_2$ law (`k=1..50` / triple-solver UNSAT `k=1..24`), 4-solver `R_3(z+6x=7y)=69`, `R_3(z+8x=9y)>=90`, prime cyclic classification $\mathcal{P}(r,k)$, and $W_c(3,4)$ coset attack.
 - [`src/cleanroom_unsat_audit.py`](src/cleanroom_unsat_audit.py): Triple-solver (`cadical195` + `glucose42` + `cms511`) clean-room UNSAT refutation audit and `S_17(52)` enumeration cross-check.
 - [`src/generate_lean_proofs.py`](src/generate_lean_proofs.py) & [`src/generate_cycle5_lean.py`](src/generate_cycle5_lean.py): Generate [`lean/VdwCerts/Certificates.lean`](lean/VdwCerts/Certificates.lean) and Section 5 of [`lean/VdwCerts/AdvancedFrontiers.lean`](lean/VdwCerts/AdvancedFrontiers.lean).
-- [`certificates/manifest.json`](certificates/manifest.json) & [`verify_all.py`](verify_all.py): SHA-256 index and standalone Python stdlib-only verifier for all 45 certificates.
+- [`certificates/manifest.json`](certificates/manifest.json) & [`verify_all.py`](verify_all.py): SHA-256 index and standalone Python stdlib-only verifier for all 47 certificates (paired with [`src/verify_collapse_and_base_t.py`](src/verify_collapse_and_base_t.py) for bounded-difference & base-`t` symmetry collapse).
 - [`drup/`](drup) & [`src/verify_wc34_and_pdw53_drup.py`](src/verify_wc34_and_pdw53_drup.py): Standalone compressed DRUP UNSAT proofs (`Wc_3_4_M75_pure3S0.drup.xz` and `pdw_5_3_odd_N67.drup.xz`) audited by a pure-stdlib 2WL RUP engine and exhaustive $\mathrm{Aff}(1,\mathbb{Z}_{25})$ orbit collapse (`500 -> 1`).
 - [`offdiag_w29_w31/`](offdiag_w29_w31): Standalone exact certificates (`CERT_01_vdw_offdiag_exact.json`, `CERT_08_vdw_and_gallai_exact_v2.json`), SAT verifiers (`verify_cert01_w29_w31.py`, `verify_cert08_w32_w39_and_g3_025.py`), and pure-kernel Lean 4 formalization (`UpperBoundsFormal.lean`) closing `w(29)=66, w(30)=69, w(31)=70, w(32)=71, w(33)=73, w(39)=82` (`r_3(66..70)=20, r_3(71..73)=21, r_3(74..81)=22, r_3(82)=23`, extending OEIS `A217005`) and exact `G_3({0,2,5}) = 77`.
 
 ## Quick Verification Commands
 
 ```powershell
-# 1. Verify all 45 JSON certificates & standalone DRUP thresholds (Python stdlib-only)
+# 1. Verify all 47 JSON certificates, collapse laws & standalone DRUP thresholds (Python stdlib-only)
 python verify_all.py
 python -u src/verify_wc34_and_pdw53_drup.py
+python -u src/verify_collapse_and_base_t.py
 
 # 2. Verify w(29..31), w(32), w(33), w(39), r_3(71..82) & G_3({0,2,5}) = 77
 python offdiag_w29_w31/verify_cert01_w29_w31.py
@@ -94,4 +95,4 @@ python src/rado_and_cyclic_frontiers.py
 
 ## Citation & License
 
-Released under the [MIT License](LICENSE). Machine-readable citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Permanent Zenodo Concept DOI: [`10.5281/zenodo.24861906`](https://doi.org/10.5281/zenodo.24861906) (`v1.3.0`: [`10.5281/zenodo.25031098`](https://doi.org/10.5281/zenodo.25031098)).
+Released under the [MIT License](LICENSE). Machine-readable citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Permanent Zenodo Concept DOI: [`10.5281/zenodo.24861906`](https://doi.org/10.5281/zenodo.24861906).
